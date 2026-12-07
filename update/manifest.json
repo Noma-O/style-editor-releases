@@ -1,7 +1,7 @@
 {
-  "build": 41,
-  "version": "1.0.41",
-  "package": "style-editor-41.tar.gz",
-  "sha256": "7a2574e83e3d9f054f5731f84b3f186036571ecfd32984e8006b33cc726117ec",
-  "notes": "Mac app updates from the public downloads page; real-Mac test of an in-app update"
+  "build": 42,
+  "version": "1.0.42",
+  "package": "style-editor-42.tar.gz",
+  "sha256": "9dc42b619adfa78b9c2fe876123b65ec0a3655cdf51c72e7ffe7531246fee6ff",
+  "notes": "Music never covers your voice any more: every music track sits under your voice and dips when you talk"
 }
