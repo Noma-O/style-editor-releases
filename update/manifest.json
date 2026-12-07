@@ -1,7 +1,7 @@
 {
-  "build": 42,
-  "version": "1.0.42",
-  "package": "style-editor-42.tar.gz",
-  "sha256": "9dc42b619adfa78b9c2fe876123b65ec0a3655cdf51c72e7ffe7531246fee6ff",
-  "notes": "Music never covers your voice any more: every music track sits under your voice and dips when you talk"
+  "build": 43,
+  "version": "1.0.43",
+  "package": "style-editor-43.tar.gz",
+  "sha256": "3bf795d955f9c43b2f9ed305bc0656155159f7229bccfca1bd9597c6b79794ed",
+  "notes": "Shorts come out finished: real music and sounds, memes and emojis placed for you, and face tracking that follows whoever is talking"
 }
