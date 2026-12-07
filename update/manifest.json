@@ -1,7 +1,7 @@
 {
-  "build": 44,
-  "version": "1.0.44",
-  "package": "style-editor-44.tar.gz",
-  "sha256": "c69c7eeb7cbde3f083aac6dfb4e85e3f0bfc1a22b6ed402496907e926c6c470d",
-  "notes": "Editor polish: always-dark edit bay, icons, full view, 9:16 / 1:1 / 16:9 shorts, an Export box with size, 60 fps and quality, Save a copy, project cards with status"
+  "build": 45,
+  "version": "1.0.45",
+  "package": "style-editor-45.tar.gz",
+  "sha256": "fc9af792e3af5022aa693f1d43620f8b23e156608c26ece3ae7d8f1ec071eaa1",
+  "notes": "First-run setup and a reorganized app: welcome steps with a real Claude sign-in test, a tidy home page, style settings in groups, one Library, and merged editor sections"
 }
