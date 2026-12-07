@@ -1,7 +1,7 @@
 {
-  "build": 43,
-  "version": "1.0.43",
-  "package": "style-editor-43.tar.gz",
-  "sha256": "3bf795d955f9c43b2f9ed305bc0656155159f7229bccfca1bd9597c6b79794ed",
-  "notes": "Shorts come out finished: real music and sounds, memes and emojis placed for you, and face tracking that follows whoever is talking"
+  "build": 44,
+  "version": "1.0.44",
+  "package": "style-editor-44.tar.gz",
+  "sha256": "c69c7eeb7cbde3f083aac6dfb4e85e3f0bfc1a22b6ed402496907e926c6c470d",
+  "notes": "Editor polish: always-dark edit bay, icons, full view, 9:16 / 1:1 / 16:9 shorts, an Export box with size, 60 fps and quality, Save a copy, project cards with status"
 }
