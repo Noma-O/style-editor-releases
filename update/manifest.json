@@ -1,7 +1,7 @@
 {
-  "build": 45,
-  "version": "1.0.45",
-  "package": "style-editor-45.tar.gz",
-  "sha256": "fc9af792e3af5022aa693f1d43620f8b23e156608c26ece3ae7d8f1ec071eaa1",
-  "notes": "First-run setup and a reorganized app: welcome steps with a real Claude sign-in test, a tidy home page, style settings in groups, one Library, and merged editor sections"
+  "build": 46,
+  "version": "1.0.46",
+  "package": "style-editor-46.tar.gz",
+  "sha256": "cc53015b0aafb4960ed2eefb43f4af7048af7d0c9ade5d2e1cfa3c9af66a5bb1",
+  "notes": "Auto layout per video, freeze-frame gags, automatic green screen, clip pack builder"
 }
