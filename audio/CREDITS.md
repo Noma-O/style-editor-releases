@@ -1,0 +1,129 @@
+# Music and sound effects used by Style Editor
+
+Downloaded by the app into its own folder. Licences:
+
+## Music (Creative Commons Attribution 4.0)
+
+- Volatile Reaction Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Cipher Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Funkorama Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Movement Proposition Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Hitman Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Galactic Rap Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Fluffing a Duck Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Pixel Peeker Polka - faster Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Merry Go Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Run Amok Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Spazzmatica Polka Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Investigations Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Night on the Docks - Sax Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Oppressive Gloom Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- The Descent Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Mistake the Getaway Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Ossuary 6 - Air Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Wallpaper Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Easy Lemon Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Bossa Antigua Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Local Forecast Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Carefree Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Life of Riley Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Dreamer Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Sad Trio Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Heartwarming Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Touching Moments Two - Higher Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Ether Vox Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Meditation Impromptu 01 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Sneaky Snitch Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Scheming Weasel faster Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Pixel Peeker Polka - slower Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Thinking Music Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+- Off to Osaka Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+
+## Sound effects, licensed (CC0, no credit needed)
+
+- whoosh: Woosh by 1bob (freesound.org/s/831936), CC0
+- whip: SWSH Badminton Racquet by JW_Audio (freesound.org/s/838766), CC0
+- page turn: Draw Knife 1 by kenney.nl, CC0
+- switch: UI Audio Switch 35 by kenney.nl, CC0
+- mouse click: Mouse Click Sound by Pixeliota (freesound.org/s/678248), CC0
+- camera shutter: DSLR Shutter fast 006 by ristooooo1 (freesound.org/s/539136), CC0
+- old camera shutter: Werra by hmilleo (freesound.org/s/409093), CC0
+- punch heavy: impactPunch_heavy_000 by kenney.nl (impact-sounds), CC0
+- punch: impactPunch_medium_000 by kenney.nl (impact-sounds), CC0
+- metal hit: impactMetal_heavy_000 by kenney.nl (impact-sounds), CC0
+- wood knock: impactWood_heavy_000 by kenney.nl (impact-sounds), CC0
+- glass hit: impactGlass_heavy_000 by kenney.nl (impact-sounds), CC0
+- bell hit: impactBell_heavy_000 by kenney.nl (impact-sounds), CC0
+- soft thud: impactSoft_heavy_000 by kenney.nl (impact-sounds), CC0
+- plate hit: impactPlate_heavy_000 by kenney.nl (impact-sounds), CC0
+- confirm: confirmation_001 by kenney.nl (interface-sounds), CC0
+- confirm 2: confirmation_002 by kenney.nl (interface-sounds), CC0
+- error buzz: error_006 by kenney.nl (interface-sounds), CC0
+- pluck: pluck_001 by kenney.nl (interface-sounds), CC0
+- pluck 2: pluck_002 by kenney.nl (interface-sounds), CC0
+- drop: drop_002 by kenney.nl (interface-sounds), CC0
+- toggle: toggle_002 by kenney.nl (interface-sounds), CC0
+- bong: bong_001 by kenney.nl (interface-sounds), CC0
+- glass ping: glass_002 by kenney.nl (interface-sounds), CC0
+- question: question_001 by kenney.nl (interface-sounds), CC0
+- pop up: maximize_006 by kenney.nl (interface-sounds), CC0
+- pop down: minimize_006 by kenney.nl (interface-sounds), CC0
+- scratch: scratch_001 by kenney.nl (interface-sounds), CC0
+- power up: powerUp1 by kenney.nl (digital-audio), CC0
+- power up 2: powerUp7 by kenney.nl (digital-audio), CC0
+- zap up: phaserUp4 by kenney.nl (digital-audio), CC0
+- zap down: phaserDown3 by kenney.nl (digital-audio), CC0
+- pep: pepSound3 by kenney.nl (digital-audio), CC0
+- high up: highUp by kenney.nl (digital-audio), CC0
+- low down: lowDown by kenney.nl (digital-audio), CC0
+- two tone: twoTone1 by kenney.nl (digital-audio), CC0
+- zap: zap1 by kenney.nl (digital-audio), CC0
+- gong: gong_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- explosion: explosion: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- boing: spring_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- boing 2: spring_04: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- slam: slam_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- splash: splash_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- bell: bell_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- plop: plop_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- paper: paper_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- door slam: door_close_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- glass break: glass_02: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- hit: hit_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- weird: weird_01: 100 CC0 SFX by rubberduck (opengameart.org), CC0
+- air whoosh: sfx100v2_air_01: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+- air whoosh 2: sfx100v2_air_02: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+- thunder: sfx100v2_thunder_01: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+- thump: sfx100v2_hit_01: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+- clang: sfx100v2_metal_hit_01: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+- wood hit: sfx100v2_wood_hit_01: 100 CC0 SFX #2 by rubberduck (opengameart.org), CC0
+
+## Meme sounds (no clear licence; only used in styles that allow them, tagged claim risk)
+
+- vine boom: vine boom (meme sound, mirrored by remotion.media)
+- bruh: bruh (meme sound, mirrored by remotion.media)
+- ding: ding (meme sound, mirrored by remotion.media)
+- windows error: windows error (meme sound, mirrored by remotion.media)
+- fah: fah (meme sound, mirrored by remotion.media)
+- spongebob fail: spongebob fail (meme sound, mirrored by remotion.media)
+- hell nah: hell nah (meme sound, mirrored by remotion.media)
+- price is right fail: price is right fail (meme sound, mirrored by remotion.media)
+- romance: romance (meme sound, mirrored by remotion.media)
+- bone crack: bone crack (meme sound, mirrored by remotion.media)
+- anime wow: anime wow (meme sound, mirrored by remotion.media)
+- yippee: yippee (meme sound, mirrored by remotion.media)
+- loading lag: loading lag (meme sound, mirrored by remotion.media)
+- wilhelm scream: wilhelm scream (meme sound, mirrored by remotion.media)
+- quack: quack (meme sound, mirrored by remotion.media)
+- skedaddle: skedaddle (meme sound, mirrored by remotion.media)
+- snapchat notification: snapchat notification (meme sound, mirrored by remotion.media)
+- ahh: ahh (meme sound, mirrored by remotion.media)
+- what: what (meme sound, mirrored by remotion.media)
+- minecraft hurt: minecraft hurt (meme sound, mirrored by remotion.media)
+- oh my god: oh my god (meme sound, mirrored by remotion.media)
+- illuminati: illuminati (meme sound, mirrored by remotion.media)
+- dramatic boom: dramatic boom (meme sound, mirrored by remotion.media)
+- triggered: triggered (meme sound, mirrored by remotion.media)
+- record scratch: record scratch (meme sound, mirrored by remotion.media)

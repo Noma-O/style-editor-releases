@@ -16,4 +16,5 @@
 Style Editor checks this page and offers new versions itself (**Style Editor › Check for Updates**).
 Your projects, styles and libraries are kept when it updates.
 
-This page holds only the finished app. There is no source code here.
+This page holds only the finished app and the music and sound effects it downloads (`audio/`, licences in
+[audio/CREDITS.md](audio/CREDITS.md)). There is no source code here.
