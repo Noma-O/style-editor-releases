@@ -1,7 +1,7 @@
 {
-  "build": 46,
-  "version": "1.0.46",
-  "package": "style-editor-46.tar.gz",
-  "sha256": "cc53015b0aafb4960ed2eefb43f4af7048af7d0c9ade5d2e1cfa3c9af66a5bb1",
-  "notes": "Auto layout per video, freeze-frame gags, automatic green screen, clip pack builder"
+  "build": 48,
+  "version": "1.0.48",
+  "package": "style-editor-48.tar.gz",
+  "sha256": "704c449c49947766fdba49b797760c08bf4125986593d2337c86b1d88dafdaaa",
+  "notes": "Free clip pack in the app: 27 licensed reaction and cutaway clips as memes, credited"
 }
