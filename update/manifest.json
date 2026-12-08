@@ -1,7 +1,7 @@
 {
-  "build": 55,
-  "version": "1.0.55",
-  "package": "style-editor-55.tar.gz",
-  "sha256": "ba48d192f89015b97472c2df872050318cc06d5c782f5255527cb33521989884",
-  "notes": "Delete projects and shorts (Recently deleted, 30 days); voice never cut mid-word"
+  "build": 59,
+  "version": "1.0.59",
+  "package": "style-editor-59.tar.gz",
+  "sha256": "c388601001aaaa50af38e98a5c7ae9eceda00a23cf7c87127346b1da00c25389",
+  "notes": "Meme clips: sturdier download, Library says what didn't arrive and why"
 }
