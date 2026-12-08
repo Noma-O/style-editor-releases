@@ -11,3 +11,9 @@ description) or public domain.
 - Charlie Chaplin 1914 Making A Living.ogv by PublicMovies, Public domain, via Wikimedia Commons: Car crash, Brawl breaks out
 - NASA Conducts Hot Fire Test of Artemis Moon Rocket Engine, NASA (public domain; no endorsement implied): Full blast, Engine roar
 - Don't Get Angry, Prelinger Archives, http://creativecommons.org/licenses/publicdomain/: Crying, Yelling lady
+
+## Green-screen clips
+
+- EXPLOSION green screen (no copyright) - the chosen one (720p, h264) by the chosen one on YouTube, CC BY 3.0, via Wikimedia Commons: Explosion
+- Creatures For Chroma Key, via the Internet Archive, http://creativecommons.org/licenses/by/3.0/: Dancing skeleton
+- Flying pirate flag (Jolly Roger) on green screen, via the Internet Archive, http://creativecommons.org/publicdomain/zero/1.0/: Pirate flag

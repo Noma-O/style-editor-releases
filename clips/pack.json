@@ -620,8 +620,1055 @@
    "credit": "Don't Get Angry, Prelinger Archives, http://creativecommons.org/licenses/publicdomain/",
    "page": "https://archive.org/details/dont_get_angry",
    "bytes": 251072
+  },
+  {
+   "id": "gs-chika-dance",
+   "name": "Chika dance",
+   "tags": [
+    "dance",
+    "celebrate",
+    "happy",
+    "anime"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-chika-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/chikaYo",
+   "key": {
+    "screen": "green",
+    "color": "0x00FF00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/chikaYo/chikaYo.mp4",
+   "sha256": "cf533f550ef8c8d868d2456f0203a93f2984e7268e6f50514e5c5174f4bd614c",
+   "start": 10.0,
+   "end": 16.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-howard-alien",
+   "name": "Howard the alien dance",
+   "tags": [
+    "dance",
+    "weird",
+    "alien",
+    "vibe"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-howard-alien.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/howard-the-alien",
+   "key": {
+    "screen": "green",
+    "color": "0x27FD00",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/howard-the-alien/Howard%20the%20Alien.mp4",
+   "sha256": "7c7b2d6f55ef6df35eac37f6a2c1af9c32a33c1d2ff5d227d4d7eef5d573562f",
+   "start": 5.0,
+   "end": 11.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-time-to-stop",
+   "name": "It's time to stop",
+   "tags": [
+    "stop",
+    "enough",
+    "too far",
+    "cringe"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-time-to-stop.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/itstimetostop_202001",
+   "key": {
+    "screen": "green",
+    "color": "0x2CFF10",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/itstimetostop_202001/it%27s%20time%20to%20stop.mp4",
+   "sha256": "fcf2d8d20420e0ba13480d1e6107ce330b9e2d72b250b27fc21086047bf8ab89",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-gaston-walk",
+   "name": "Gaston walk",
+   "tags": [
+    "walk",
+    "leaving",
+    "confident",
+    "strut"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-gaston-walk.mp4",
+   "seconds": 5.0,
+   "tier": "original",
+   "page": "https://archive.org/details/no-archives-like-gaston",
+   "key": {
+    "screen": "green",
+    "color": "0x22C102",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/no-archives-like-gaston/15%20Gaston%20walk%20Meme%20%28green%20screen%29.MOV",
+   "sha256": "cb403cb3a339ca29c702bb6b0c6e0c751b1edaa3cc1d674de71f814405db1851",
+   "start": 0.0,
+   "end": 5.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-gaston-barge",
+   "name": "Gaston barging in",
+   "tags": [
+    "interrupt",
+    "barge",
+    "entrance",
+    "shock"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-gaston-barge.mp4",
+   "seconds": 5.7,
+   "tier": "original",
+   "page": "https://archive.org/details/baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "key": {
+    "screen": "green",
+    "color": "0x22C102",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Gaston%2C%20BAAAAAAAAAAARGE%21%20%28Green%20Screen.%29.mp4",
+   "sha256": "80e82f643ffa02351a64aab0a7f495b2b5aa474148b22a531c510007c8f0b1df",
+   "start": 0.0,
+   "end": 5.7,
+   "risk": "high"
+  },
+  {
+   "id": "gs-timon-pumbaa-interrupt",
+   "name": "Timon and Pumbaa interrupt",
+   "tags": [
+    "interrupt",
+    "rewind",
+    "wait",
+    "what"
+   ],
+   "mood": "funny",
+   "use": "cutaway",
+   "file": "clips/gs-timon-pumbaa-interrupt.mp4",
+   "seconds": 7.0,
+   "tier": "original",
+   "page": "https://archive.org/details/timon-and-pumbaa-at-the-Cinema-Interrupt-Rewind-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00D700",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/timon-and-pumbaa-at-the-Cinema-Interrupt-Rewind-green-screen/Timon%20and%20Pumbaa%20Interrupt%202%20Green%20Screen.mp4",
+   "sha256": "eed594ed1fb26f55315419312421beda4092f868fcba1c261f20254fa6de59e2",
+   "start": 0.0,
+   "end": 7.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-penguins-dance",
+   "name": "Dancing penguins",
+   "tags": [
+    "dance",
+    "celebrate",
+    "party",
+    "win"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-penguins-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/greenscreen-dancing-penguins-of-madagascar",
+   "key": {
+    "screen": "green",
+    "color": "0x00FD00",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/greenscreen-dancing-penguins-of-madagascar/%5BGreenscreen%5D%20Dancing%20Penguins%20of%20Madagascar.mp4",
+   "sha256": "7bad4717bb8ed550b92e52f408aff3fcbafbf53d27b5112eca8a80ebac4bb749",
+   "start": 5.0,
+   "end": 11.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-penguins-drop-in",
+   "name": "Penguins drop in",
+   "tags": [
+    "entrance",
+    "arrive",
+    "surprise",
+    "here we go"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-penguins-drop-in.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/penguins-of-madagascar-drop-in-green-screen-with-vocals-and-no-background-music",
+   "key": {
+    "screen": "green",
+    "color": "0x59FD3D",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/penguins-of-madagascar-drop-in-green-screen-with-vocals-and-no-background-music/Penguins%20of%20Madagascar%20Drop%20In%20Green%20Screen%20%28with%20Vocals%20and%20No%20Background%20Music%29.mp4",
+   "sha256": "ee8b5539c3b87d50ec6a9ed038311bd3fa92818075fda156251ee8286c036592",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-smile-and-wave",
+   "name": "Just smile and wave",
+   "tags": [
+    "awkward",
+    "pretend",
+    "wave",
+    "nothing to see"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/gs-smile-and-wave.mp4",
+   "seconds": 4.1,
+   "tier": "original",
+   "page": "https://archive.org/details/just-smile-and-wave-boys-meme-skipper-the-penguin-madagascar-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.18,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/just-smile-and-wave-boys-meme-skipper-the-penguin-madagascar-green-screen/JustSmileandWaveBoysmeme-SkipperthePengu.mp4",
+   "sha256": "207d54c2670e9ee6cc70ac1109c50577db1a51b17be269a2bea1d369f59999af",
+   "start": 0.0,
+   "end": 4.09,
+   "risk": "high"
+  },
+  {
+   "id": "gs-didnt-see-anything",
+   "name": "You didn't see anything",
+   "tags": [
+    "awkward",
+    "hide",
+    "oops",
+    "nothing to see"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/gs-didnt-see-anything.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/madagascar-you-didnt-see-anything-skipper-penguin-meme-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF08",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/madagascar-you-didnt-see-anything-skipper-penguin-meme-green-screen/Madagascar-YouDidn%27tSeeAnything%21-Skipper.mp4",
+   "sha256": "c08e22cd89cfcc527d059d497098d151a85b41c4b39f03eef32c0dc3693898eb",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-four-peters",
+   "name": "The four Peters",
+   "tags": [
+    "dance",
+    "silly",
+    "celebrate"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-four-peters.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/guy-four-peter",
+   "key": {
+    "screen": "green",
+    "color": "0x22C102",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/guy-four-peter/Family%20Guy%20The%20Four%20Peters.%20%28Green%20Screen.%29.mp4",
+   "sha256": "61756ed6bcb10c347dddb73e485d0ca020c1bade3fd221be4a6be297e7fa339c",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-peter-ooo",
+   "name": "Peter Griffin Ooooo",
+   "tags": [
+    "excited",
+    "ooh",
+    "interested",
+    "hype"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-peter-ooo.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/ooooooooo_202406",
+   "key": {
+    "screen": "green",
+    "color": "0x22C102",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/ooooooooo_202406/Peter%20Griffin_%20Ooooooooo%20%28Green%20Screen.%29.mp4",
+   "sha256": "2c8e94cb232046b494c9ee55babd2f54520befafb758259e6a0da006f9f729c6",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-mission-passed",
+   "name": "Mission passed, respect +",
+   "tags": [
+    "win",
+    "success",
+    "done",
+    "respect"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-mission-passed.mp4",
+   "seconds": 5.5,
+   "tier": "original",
+   "page": "https://archive.org/details/green-screen-4-k-mission-passed-respect-gta-san-andreas",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/green-screen-4-k-mission-passed-respect-gta-san-andreas/Green_screen_4K_Mission_passed_respect__GTA_San_Andreas.mp4",
+   "sha256": "13d9d8ad75b0568e77602be3e9a2b29dc6e7c60eb0736e35820029983c9c9833",
+   "start": 0.5,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-another-two-hours",
+   "name": "This went on for another two hours",
+   "tags": [
+    "long",
+    "forever",
+    "time skip",
+    "boring"
+   ],
+   "mood": "funny",
+   "use": "cutaway",
+   "file": "clips/gs-another-two-hours.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/4c-74a-88ad-0b-6eefc-video",
+   "key": {
+    "screen": "green",
+    "color": "0x00BE37",
+    "similarity": 0.03,
+    "blend": 0.015
+   },
+   "url": "https://archive.org/download/4c-74a-88ad-0b-6eefc-video/4c74a88ad0b6eefc-video.mov",
+   "sha256": "2165f3fafddea6dfbdb101ccf8bd623ab782eda008cb28cd501a67935ffc6b57",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-be-right-back",
+   "name": "We'll be right back",
+   "tags": [
+    "break",
+    "cut",
+    "awkward",
+    "pause"
+   ],
+   "mood": "awkward",
+   "use": "cutaway",
+   "file": "clips/gs-be-right-back.mp4",
+   "seconds": 5.61,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-WBYdMrUd0w0",
+   "key": {
+    "screen": "green",
+    "color": "0x00D712",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/youtube-WBYdMrUd0w0/WBYdMrUd0w0.webm",
+   "sha256": "e68a320ec22ea4c16130763f42ccb48c85c81a74258a23f302e351a5b7792b3e",
+   "start": 0.0,
+   "end": 5.6,
+   "risk": "high"
+  },
+  {
+   "id": "gs-join-them",
+   "name": "If you can't beat them, join them",
+   "tags": [
+    "give in",
+    "join",
+    "fine",
+    "relatable"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-join-them.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/b10583ceef840f2e-video",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF06",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/b10583ceef840f2e-video/b10583ceef840f2e-video.mp4",
+   "sha256": "db4676ce354f8b0056265a849c19742fab078e8dc9b7d20695386d004781c218",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-dancing-cat",
+   "name": "Dancing cat",
+   "tags": [
+    "dance",
+    "cat",
+    "happy",
+    "vibe"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-dancing-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/dancing-cat-meme-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x02F303",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/dancing-cat-meme-green-screen/Dancing%20Cat%20Meme%20-%20Green%20Screen.mp4",
+   "sha256": "57df8d843fe88b3ad9fe02bef64aa7b022346995252299e32c49cd80f7b96c24",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-laughing-dog",
+   "name": "Laughing dog",
+   "tags": [
+    "laugh",
+    "funny",
+    "lol",
+    "dog"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-laughing-dog.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/green-screen-laughing-dog-meme",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/green-screen-laughing-dog-meme/Green%20Screen%20Laughing%20Dog%20Meme.mp4",
+   "sha256": "0e69c00c7f871049b24d2b5e3a67828e320d302c94f23606db75d3067fbbb4d1",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-speed-shocked",
+   "name": "Speed shocked",
+   "tags": [
+    "shock",
+    "what",
+    "no way",
+    "surprised"
+   ],
+   "mood": "tense",
+   "use": "reaction",
+   "file": "clips/gs-speed-shocked.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/green-screen-laughing-dog-meme",
+   "key": {
+    "screen": "green",
+    "color": "0x79FE00",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/green-screen-laughing-dog-meme/iShowSpeed%20Shocking%20-%20Green%20Screen.mp4",
+   "sha256": "d49253d379bcc222f98d8735e16f5be7604d1f68ef9c4a4e90a6819fcdc355c4",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-are-you-sure",
+   "name": "Are you sure about that?",
+   "tags": [
+    "doubt",
+    "lie",
+    "really",
+    "sure"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-are-you-sure.mp4",
+   "seconds": 6.21,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-BLikP6BDH5w",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/youtube-BLikP6BDH5w/BLikP6BDH5w.webm",
+   "sha256": "150d2643978ec0091babf6da4576157a92060cd233678a4578455fcc4f26d883",
+   "start": 0.0,
+   "end": 6.2,
+   "risk": "high"
+  },
+  {
+   "id": "gs-rizz-dance",
+   "name": "Rizz dance",
+   "tags": [
+    "dance",
+    "rizz",
+    "flex",
+    "confident"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-rizz-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/mr-beast-rizz-dance-meme-green-screen-1080-p-hd",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/mr-beast-rizz-dance-meme-green-screen-1080-p-hd/MrBeast%20Rizz%20Dance%20Meme%20-%20Green%20Screen%281080P_HD%29.mp4",
+   "sha256": "33e3d639635cf42d7974fae4bf98a5ccd54d4b584e90a9321b5d6a82152bfa4e",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-goku-cumbia",
+   "name": "Goku dancing",
+   "tags": [
+    "dance",
+    "anime",
+    "vibe",
+    "celebrate"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-goku-cumbia.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/gokubailandocumbiapantallaverde360p",
+   "key": {
+    "screen": "green",
+    "color": "0x116D2F",
+    "similarity": 0.03,
+    "blend": 0.015
+   },
+   "url": "https://archive.org/download/gokubailandocumbiapantallaverde360p/Goku%20bailando%20cumbia%20pantalla%20verde%28360P%29.mp4",
+   "sha256": "36a1b5c0707e1bb5193d7054f0dcfc8175658c64dd4102c3d82d64c2da54c384",
+   "start": 3.0,
+   "end": 9.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-distraction-dance",
+   "name": "Distraction dance",
+   "tags": [
+    "dance",
+    "distract",
+    "silly",
+    "stickman"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-distraction-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/henry-stickmin-distraction-dance-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/henry-stickmin-distraction-dance-green-screen/Henry%20Stickmin%20Distraction%20Dance%20Green%20Screen.mp4",
+   "sha256": "0e36122090600fe7562686d16c80a304a8ef8048bd621ee500121a7473564f6a",
+   "start": 2.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-wow",
+   "name": "Wow",
+   "tags": [
+    "wow",
+    "impressed",
+    "nice"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-wow.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/MemeWoWUAUChromaKeyEditions",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF08",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/MemeWoWUAUChromaKeyEditions/Meme%20-%20WoW%20%28UAU%29%20Chroma%20Key%20-%20Editions.mp4",
+   "sha256": "adf1f4a302734164a38899b1ea628f96b3c0f7aaf7d3a8470c9b766c89c40524",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-roblox-dance",
+   "name": "Roblox dance",
+   "tags": [
+    "dance",
+    "roblox",
+    "gaming",
+    "vibe"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-roblox-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/roblox-dance-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00D100",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/roblox-dance-green-screen/Roblox%20Dance%20Green%20Screen.mp4",
+   "sha256": "bbfcf83c1c0909aba40fa2b8076d765910176ae1025d6a6049b56264a2f695fd",
+   "start": 2.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-dj-cat",
+   "name": "DJ cat",
+   "tags": [
+    "cat",
+    "dj",
+    "music",
+    "vibe",
+    "cat meme"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-dj-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF08",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/DJ%E7%8C%AB.mp4",
+   "sha256": "241fea5d4ca129cc77dc9ebfbf9f86fb1499b4a35b66f47648ad915ba3255711",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-dubidubidu-cat",
+   "name": "Dubidubidu cat",
+   "tags": [
+    "cat",
+    "chipi chipi",
+    "vibe",
+    "cat meme"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-dubidubidu-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF07",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/Dubidubidu%E7%8C%AB%EF%BC%88%E3%81%A1%E3%81%B2%E3%82%9A%E3%81%A1%E3%82%83%E3%81%AF%E3%82%9A%EF%BC%89.mp4",
+   "sha256": "267fc75a07069d9361446aea87869be56e6a6f70e0d4d8b293995600c569d3a6",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-edm-cat",
+   "name": "EDM cat",
+   "tags": [
+    "cat",
+    "dance",
+    "hype",
+    "cat meme"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-edm-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x16FF0A",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/EDM%E7%8C%AB.mp4",
+   "sha256": "406f97e77a817c40404bb61e0d30b2c25755443286be14597e19477537afed69",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-girlfriend-cat",
+   "name": "Girlfriend cat",
+   "tags": [
+    "cat",
+    "dance",
+    "happy",
+    "cat meme"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-girlfriend-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x16FF0A",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/Girlfriend%E7%8C%AB.mp4",
+   "sha256": "5d0c81ab06b84e1bbf851b74af44f0f226c5bec5c9c18fa75b132c1fdef2af29",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-not-happy-cat",
+   "name": "Not happy cat",
+   "tags": [
+    "cat",
+    "sad",
+    "angry",
+    "no",
+    "cat meme"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/gs-not-happy-cat.mp4",
+   "seconds": 3.67,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF06",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/Not%20happy%E7%8C%AB.mp4",
+   "sha256": "4d07350e09ef4fb8385b546fef4464111a4f51cd92e3d0ee09bf23487b0e4671",
+   "start": 0.0,
+   "end": 3.67,
+   "risk": "high"
+  },
+  {
+   "id": "gs-typing-cat",
+   "name": "Typing cat",
+   "tags": [
+    "cat",
+    "computer",
+    "working",
+    "typing",
+    "cat meme"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-typing-cat.mp4",
+   "seconds": 5.6,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF08",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/PC%E3%82%AB%E3%82%BF%E3%82%AB%E3%82%BF%E7%8C%AB.mp4",
+   "sha256": "276b7079417e209fff8acbd22010e9ba93bb3b5d278e2d997e1b368f3000f2ac",
+   "start": 0.0,
+   "end": 5.6,
+   "risk": "high"
+  },
+  {
+   "id": "gs-waiting-cat",
+   "name": "Waiting cat",
+   "tags": [
+    "cat",
+    "waiting",
+    "stare",
+    "cat meme"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/gs-waiting-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF06",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/Waiting%20For%20Love%E7%8C%AB%E3%80%90%E3%82%AB%E3%83%9E%E3%82%AD%E3%83%AA%E3%82%BF%E3%82%99%E3%83%B3%E3%82%B9%E3%81%97%E3%82%99%E3%82%83%E3%81%AD%E3%81%87%E3%82%88%E5%8E%9F%E6%9B%B2%E8%81%B4%E3%81%91%E3%80%91.mp4",
+   "sha256": "970a5b02ac5880e65ee1ccc8f9cf1eb04830169996b46c3a4f557120afb5515c",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-screaming-goat",
+   "name": "Screaming goat",
+   "tags": [
+    "scream",
+    "loud",
+    "goat",
+    "what"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-screaming-goat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x00FD02",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84%E3%83%A4%E3%82%AD%E3%82%99%20%20%20GB%E7%B4%A0%E6%9D%90%23%E7%B4%A0%E6%9D%90%20%23meme%20%23memes.mp4",
+   "sha256": "874be66d898123090cb3d8a6e6da0ab52be1174d49841ae3ee2b3ce41cf19814",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-waving-kitten",
+   "name": "Waving kitten",
+   "tags": [
+    "cat",
+    "wave",
+    "hi",
+    "bye",
+    "cat meme"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-waving-kitten.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x13FF08",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/%E3%81%8A%E6%89%8B%E6%89%8B%E3%83%95%E3%82%9A%E3%83%A9%E3%83%95%E3%82%9A%E3%83%A9%E5%AD%90%E7%8C%AB.mp4",
+   "sha256": "0c8f89d82ea60053729bb2f01dc9b4fe47e5ebbe47be12dd438e580fea17e406",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-chewing-cat",
+   "name": "Chewing cat",
+   "tags": [
+    "cat",
+    "chew",
+    "talking",
+    "yapping",
+    "cat meme"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-chewing-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "key": {
+    "screen": "green",
+    "color": "0x17E807",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/%E3%81%8B%E3%81%BF%E7%A0%95%E3%81%8F%E7%8C%AB.mp4",
+   "sha256": "87555c791c94c9a71eeb428a77860b7d36dc5584de9430f72e48a0dd3da89d5d",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-3d-saul",
+   "name": "3D Saul Goodman",
+   "tags": [
+    "stare",
+    "serious",
+    "lawyer",
+    "think"
+   ],
+   "mood": "tense",
+   "use": "reaction",
+   "file": "clips/mc-3d-saul.mp4",
+   "seconds": 5.97,
+   "tier": "original",
+   "page": "https://archive.org/details/0427-3",
+   "url": "https://archive.org/download/0427-3/3d-saul-saul-goodman.mp4",
+   "sha256": "13e6d8625f917ad846a76c89a9c437206e52e0178ebde8d890c34328af5af3bb",
+   "start": 0.0,
+   "end": 5.97,
+   "risk": "high"
+  },
+  {
+   "id": "gs-explosion",
+   "name": "Explosion",
+   "tags": [
+    "explosion",
+    "boom",
+    "blow up",
+    "fail"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-explosion.mp4",
+   "seconds": 5.98,
+   "tier": "licensed",
+   "page": "https://commons.wikimedia.org/wiki/File:EXPLOSION_green_screen_(no_copyright)_-_the_chosen_one_(720p,_h264).webm",
+   "key": {
+    "screen": "green",
+    "color": "0x00CA1E",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "license": "CC BY 3.0",
+   "credit": "EXPLOSION green screen (no copyright) - the chosen one (720p, h264) by the chosen one on YouTube, CC BY 3.0, via Wikimedia Commons",
+   "risk": "safe",
+   "bytes": 737985
+  },
+  {
+   "id": "gs-dancing-skeleton",
+   "name": "Dancing skeleton",
+   "tags": [
+    "skeleton",
+    "dance",
+    "spooky",
+    "dead"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-dancing-skeleton.mp4",
+   "seconds": 6.02,
+   "tier": "licensed",
+   "page": "https://archive.org/details/EvaVikstromCreaturesForChromaKey",
+   "key": {
+    "screen": "green",
+    "color": "0x22EE03",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "license": "http://creativecommons.org/licenses/by/3.0/",
+   "credit": "Creatures For Chroma Key, via the Internet Archive, http://creativecommons.org/licenses/by/3.0/",
+   "risk": "safe",
+   "bytes": 144521
+  },
+  {
+   "id": "gs-pirate-flag",
+   "name": "Pirate flag",
+   "tags": [
+    "pirate",
+    "flag",
+    "steal",
+    "raid"
+   ],
+   "mood": "hype",
+   "use": "cutaway",
+   "file": "clips/gs-pirate-flag.mp4",
+   "seconds": 6.0,
+   "tier": "licensed",
+   "page": "https://archive.org/details/FlyingPirateFlagJollyRogerOnGreenScreen",
+   "key": {
+    "screen": "green",
+    "color": "0x6FFE11",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "credit": "Flying pirate flag (Jolly Roger) on green screen, via the Internet Archive, http://creativecommons.org/publicdomain/zero/1.0/",
+   "risk": "safe",
+   "bytes": 993633
   }
  ],
  "built": 1796689735,
- "version": 1796689967
+ "version": 1796713734
 }
