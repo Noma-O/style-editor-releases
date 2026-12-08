@@ -1,7 +1,7 @@
 {
-  "build": 48,
-  "version": "1.0.48",
-  "package": "style-editor-48.tar.gz",
-  "sha256": "704c449c49947766fdba49b797760c08bf4125986593d2337c86b1d88dafdaaa",
-  "notes": "Free clip pack in the app: 27 licensed reaction and cutaway clips as memes, credited"
+  "build": 51,
+  "version": "1.0.51",
+  "package": "style-editor-51.tar.gz",
+  "sha256": "1c6324a1d861e92286225b84cf8f8af64caa52a9bfc92d4c4c8c88dfdbd2c9cc",
+  "notes": "Real meme clips per style (1/2/3, spread out), built-in green-screen and meme clips, kept batches, version + updates in the menu"
 }
