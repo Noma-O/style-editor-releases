@@ -1667,8 +1667,386 @@
    "credit": "Flying pirate flag (Jolly Roger) on green screen, via the Internet Archive, http://creativecommons.org/publicdomain/zero/1.0/",
    "risk": "safe",
    "bytes": 993633
+  },
+  {
+   "id": "gs-timon-pumbaa-cinema",
+   "name": "Timon and Pumbaa at the cinema",
+   "tags": [
+    "watching",
+    "audience",
+    "cinema",
+    "commentary"
+   ],
+   "mood": "funny",
+   "use": "cutaway",
+   "file": "clips/gs-timon-pumbaa-cinema.mp4",
+   "seconds": 7.0,
+   "tier": "original",
+   "page": "https://archive.org/details/timon-and-pumbaa-at-the-cinema-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00D700",
+    "similarity": 0.11,
+    "blend": 0.055
+   },
+   "url": "https://archive.org/download/timon-and-pumbaa-at-the-cinema-green-screen/y2meta.net_1080p-timon-and-pumbaa-interrupt-2-green-screen-widescreen-scope.mp4",
+   "sha256": "488ccfa98b7a8abfb8dd65d17c68a305b3545d517b01e759e8da79f9952c5bb3",
+   "start": 0.0,
+   "end": 7.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-anime-ritual",
+   "name": "Anime summoning ritual",
+   "tags": [
+    "summon",
+    "ritual",
+    "chaos",
+    "plan"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-anime-ritual.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/filthy-frank-you-really-need-to-stop.",
+   "key": {
+    "screen": "green",
+    "color": "0x00FB00",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/filthy-frank-you-really-need-to-stop./Anime%20Ritual%20Meme%20Green%20Screen.mp4",
+   "sha256": "636d8513b3e890c3f622018aae158a71b93f4886a0480a38857e0558314d1933",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-what-are-you-doing",
+   "name": "What are you doing",
+   "tags": [
+    "confused",
+    "what",
+    "stop",
+    "huh"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-what-are-you-doing.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/filthy-frank-you-really-need-to-stop.",
+   "key": {
+    "screen": "green",
+    "color": "0x00FC00",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/filthy-frank-you-really-need-to-stop./Beetlejuice%20What%20Are%20You%20Doing%20%20%20Green%20Screen%20Meme.mp4",
+   "sha256": "cab543afa36281d06289ba222224228436a9d3bfe41085e27a2d92c4c80d8fb0",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-bully-maguire-dance",
+   "name": "Bully Maguire dance",
+   "tags": [
+    "dance",
+    "strut",
+    "confident",
+    "cringe"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-bully-maguire-dance.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/filthy-frank-you-really-need-to-stop.",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/filthy-frank-you-really-need-to-stop./Bully%20Maguire%20green%20screen%20dancing.mp4",
+   "sha256": "88c4a4fa9843ed575efa341f3f34a37701eeadfadefabc05ba04d134c2b8cb8f",
+   "start": 1.0,
+   "end": 9.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-deal-with-it",
+   "name": "Deal with it glasses",
+   "tags": [
+    "cool",
+    "deal with it",
+    "win",
+    "swag"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-deal-with-it.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/filthy-frank-you-really-need-to-stop.",
+   "key": {
+    "screen": "green",
+    "color": "0x00FF00",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/filthy-frank-you-really-need-to-stop./Deal%20With%20It%20Glasses%20Green%20Screen%20Source%20MLG.mp4",
+   "sha256": "a92702f31f27f3e69c279319cc44c8caf91c105d186738f5096f6acff23c7257",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-epic-sax-guy",
+   "name": "Epic sax guy",
+   "tags": [
+    "music",
+    "vibe",
+    "celebrate",
+    "epic"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-epic-sax-guy.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/filthy-frank-you-really-need-to-stop.",
+   "key": {
+    "screen": "green",
+    "color": "0x00E600",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/filthy-frank-you-really-need-to-stop./Epic%20Sax%20Guy%20Greenscreen.mp4",
+   "sha256": "217806640424eee2c048218b34502855f955a2fa01c49a68eed9d2f6c26ce359",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-no-problem-bunny",
+   "name": "No problem bunny",
+   "tags": [
+    "no problem",
+    "easy",
+    "sure",
+    "happy"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-no-problem-bunny.mp4",
+   "seconds": 6.02,
+   "tier": "original",
+   "page": "https://archive.org/details/cuddles-no-problem-fruit-loops-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00FD00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/cuddles-no-problem-fruit-loops-green-screen/Cuddles%20No%20problem%20Fruit%20Loops%20Green%20Screen.mp4",
+   "sha256": "9ebf7e3d6544cca2ff8444056a325ba02476e244b612816a49b5afa881eac042",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-spinning-gabriel",
+   "name": "Spinning Gabriel",
+   "tags": [
+    "spin",
+    "dance",
+    "anime",
+    "vibe"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-spinning-gabriel.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-Rl_U0hN0LtI",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/youtube-Rl_U0hN0LtI/Rl_U0hN0LtI.webm",
+   "sha256": "d56324fbae2c33d03db30f3d90aebff4577b70bda93959c55c80e191ae8ece00",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-happy-dance",
+   "name": "Happy dance",
+   "tags": [
+    "dance",
+    "happy",
+    "celebrate",
+    "win"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-happy-dance.mp4",
+   "seconds": 7.0,
+   "tier": "original",
+   "page": "https://archive.org/details/img-4379_202402",
+   "key": {
+    "screen": "green",
+    "color": "0x30FD48",
+    "similarity": 0.05,
+    "blend": 0.025
+   },
+   "url": "https://archive.org/download/img-4379_202402/IMG_4379.MOV",
+   "sha256": "b0afd168e9beb449cd709823f43682894306a68edaf1f30abe55da71e64df16d",
+   "start": 0.0,
+   "end": 7.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-triggered",
+   "name": "Triggered",
+   "tags": [
+    "angry",
+    "rage",
+    "triggered",
+    "mad"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-triggered.mp4",
+   "seconds": 5.0,
+   "tier": "original",
+   "page": "https://archive.org/details/triggered-green-screen_202311",
+   "key": {
+    "screen": "green",
+    "color": "0x00FE00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/triggered-green-screen_202311/Triggered%20Green%20Screen.mp4",
+   "sha256": "d3b6bb6641d5dde6979d8c79a8f268d93bd5e8c7ce39c19245986bc32d7b29df",
+   "start": 0.0,
+   "end": 5.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-this-place-sucks",
+   "name": "This place sucks",
+   "tags": [
+    "bored",
+    "sucks",
+    "complain",
+    "cartoon"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/gs-this-place-sucks.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/beavis-this-place-sucks-butt-head-every-other-place-sucks-too-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x00FC00",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/beavis-this-place-sucks-butt-head-every-other-place-sucks-too-green-screen/Beavis%20%20this%20place%20sucks%20%20Butt-Head%20%20every%20other%20place%20sucks%20too%20%20green%20screen.mp4",
+   "sha256": "2e0f5e313c55f47ff3c48ed5e312acc13a419326616179e5c053937dfd7a63a4",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-sakura-dance",
+   "name": "Fighting game dance (Sakura)",
+   "tags": [
+    "dance",
+    "gaming",
+    "win",
+    "victory"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-sakura-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/sakura-dancing-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x07FD14",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/sakura-dancing-green-screen/z2026-09-30%2017-44-14.mkv",
+   "sha256": "1579c1c4cb43c3d6b137d09699661221d0b7226abd85713eee6fea2166367dc8",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-akuma-dance",
+   "name": "Fighting game dance (Akuma)",
+   "tags": [
+    "dance",
+    "gaming",
+    "flex",
+    "victory"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-akuma-dance.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/akuma-dancing-green-screen",
+   "key": {
+    "screen": "green",
+    "color": "0x07FD14",
+    "similarity": 0.14,
+    "blend": 0.06
+   },
+   "url": "https://archive.org/download/akuma-dancing-green-screen/z2026-09-30%2017-46-31.mkv",
+   "sha256": "c75f954fb07c403ecdf94b6ed313efa1159f48989d2628c64c26fc4f7152daa7",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "gs-falling-hearts",
+   "name": "Falling hearts",
+   "tags": [
+    "love",
+    "wholesome",
+    "cute",
+    "aww"
+   ],
+   "mood": "wholesome",
+   "use": "reaction",
+   "file": "clips/gs-falling-hearts.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/17_20220612",
+   "key": {
+    "screen": "green",
+    "color": "0x00BE00",
+    "similarity": 0.08,
+    "blend": 0.04
+   },
+   "url": "https://archive.org/download/17_20220612/18.mp4",
+   "sha256": "5bb3382efceb4b5f2fa97f6930770e28ca0bceddaaedba2b7be19d6904a703c9",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
   }
  ],
  "built": 1796689735,
- "version": 1796713734
+ "version": 1796753931
 }
