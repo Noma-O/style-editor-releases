@@ -1,7 +1,7 @@
 {
-  "build": 68,
-  "version": "1.0.68",
-  "package": "style-editor-68.tar.gz",
-  "sha256": "86b5498bc522727938694f0e6a0f27d3c8f764881fdb9b80bd4b6aab1bc5cf1c",
-  "notes": "Sound effects now play just their punch instead of the whole file, and stop before your next words. Drag a sound's end on the timeline, or type its length, to change it. Meme clips fade out instead of cutting off."
+  "build": 69,
+  "version": "1.0.69",
+  "package": "style-editor-69.tar.gz",
+  "sha256": "abce2eb0f5aa9cfc9a22eaa0c58fe6c1726b8648028386a497be8145e67012eb",
+  "notes": "Fixes Make shorts stopping with an FFmpeg error when a meme clip had no sound of its own. Also in this update: sound effects play just their punch, and you can drag or type a sound's length."
 }
