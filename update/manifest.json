@@ -1,7 +1,7 @@
 {
-  "build": 59,
-  "version": "1.0.59",
-  "package": "style-editor-59.tar.gz",
-  "sha256": "c388601001aaaa50af38e98a5c7ae9eceda00a23cf7c87127346b1da00c25389",
-  "notes": "Meme clips: sturdier download, Library says what didn't arrive and why"
+  "build": 66,
+  "version": "1.0.66",
+  "package": "style-editor-66.tar.gz",
+  "sha256": "7b718cd10c547bcf3bc41fba0626f409e56c1edd46e2830045e3fd1753d739a0",
+  "notes": "Hype effects: action labels, colour washes, yell punches, a music drop on the payoff and an aura ending. Smoother exports (no more skipped frame)."
 }
