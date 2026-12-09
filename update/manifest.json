@@ -1,7 +1,7 @@
 {
-  "build": 66,
-  "version": "1.0.66",
-  "package": "style-editor-66.tar.gz",
-  "sha256": "7b718cd10c547bcf3bc41fba0626f409e56c1edd46e2830045e3fd1753d739a0",
-  "notes": "Hype effects: action labels, colour washes, yell punches, a music drop on the payoff and an aura ending. Smoother exports (no more skipped frame)."
+  "build": 68,
+  "version": "1.0.68",
+  "package": "style-editor-68.tar.gz",
+  "sha256": "86b5498bc522727938694f0e6a0f27d3c8f764881fdb9b80bd4b6aab1bc5cf1c",
+  "notes": "Sound effects now play just their punch instead of the whole file, and stop before your next words. Drag a sound's end on the timeline, or type its length, to change it. Meme clips fade out instead of cutting off."
 }
