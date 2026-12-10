@@ -1,7 +1,7 @@
 {
-  "build": 72,
-  "version": "1.0.72",
-  "package": "style-editor-72.tar.gz",
-  "sha256": "b6eecd46af8c772322d61178dc2e5fd0c3e182a5f98e677696c3cdb33fd53f5d",
-  "notes": "More hype: glitch, whip, fisheye lean-in, speed ramps over quiet moments, glowing emoji stickers and a colour look per short. Fixed: punch-ins and push-ins now zoom where they aim (they used to drift to the top-left corner), and the yell punch really shakes."
+  "build": 74,
+  "version": "1.0.74",
+  "package": "style-editor-74.tar.gz",
+  "sha256": "df1494f1c1dd10417cb15916169db47e4cee6c8cddf3bf5a946502ecccade0eb",
+  "notes": "Shorts can now post themselves to YouTube: each new short gets a time at least 6 hours out, and you can Hold it, move it, or post it now from the home screen. If you were already signed in to YouTube, reconnect once so Hold works on shorts that are already up. Also includes hype batch 2."
 }
