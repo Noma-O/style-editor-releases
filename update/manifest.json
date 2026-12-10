@@ -1,7 +1,7 @@
 {
-  "build": 86,
-  "version": "1.0.86",
-  "package": "style-editor-86.tar.gz",
-  "sha256": "b755e92789f6c7cf8f8283baaff357a5bbd130c43bb5687c461c9e40ad6eeecf",
-  "notes": "Directed clipping: type what you want clipped (\"only the part about my car\", \"3 clips of my best reactions\") before Make shorts."
+  "build": 87,
+  "version": "1.0.87",
+  "package": "style-editor-87.tar.gz",
+  "sha256": "7f28e6bbee3236d7a03b039332d23eeb7412907d55d40e467c79f7b1a45b6343",
+  "notes": "Storyboard mode (switch it on in Style): hook, rise, climax and payoff cards for every short, edited with the AI helper."
 }
