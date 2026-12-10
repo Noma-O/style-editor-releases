@@ -1,7 +1,7 @@
 {
-  "build": 78,
-  "version": "1.0.78",
-  "package": "style-editor-78.tar.gz",
-  "sha256": "fb28120da4c0d1ec18448ad4e02a2b7a51e9697a1794d00e6905c79b6e3dd976",
-  "notes": "What keeps viewers watching: after a short goes live, the app reads YouTube's numbers, shows where viewers left and what was on screen, and suggests style changes the numbers back up (reconnect YouTube once)"
+  "build": 82,
+  "version": "1.0.82",
+  "package": "style-editor-82.tar.gz",
+  "sha256": "37355aa92aae7ee989341c2e6090ec555ab8781494d3696920ed2c9ea63b2093",
+  "notes": "Auto B-roll: photos of things you name, free and credited. Every Make shorts run is its own project. Full-screen meme clips only on a beat and only when they fit (new Style setting: green screens first, mix, or video clips first). Meme sounds ring out long enough to be recognised."
 }
