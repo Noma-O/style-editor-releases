@@ -1,7 +1,7 @@
 {
-  "build": 75,
-  "version": "1.0.75",
-  "package": "style-editor-75.tar.gz",
-  "sha256": "80863c6f2e25b0e233e8582098ce115325eb660ae0a2dc988b6ef7e3e0c31c44",
-  "notes": "Style twin: the app now learns the fixes you keep making after its own edit (pauses you cut, how long memes and sounds stay, which way you nudge effects, how busy you like it, your look and caption settings) and makes the next shorts that way. The Style tab shows how much of its edit you kept on your last 5 shorts. Every learned change has an Undo."
+  "build": 76,
+  "version": "1.0.76",
+  "package": "style-editor-76.tar.gz",
+  "sha256": "0cd0985074c0d445d9124d6985f896693e654269353d4071186a7b69149e6ff0",
+  "notes": "Animated captions: seven caption looks (pop, bounce, karaoke, box, one word, hype), green/red/yellow colours for meaning words, and the hook title can fade, pop or slide in"
 }
