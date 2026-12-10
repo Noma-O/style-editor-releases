@@ -2045,8 +2045,507 @@
    "start": 0.0,
    "end": 6.0,
    "risk": "high"
+  },
+  {
+   "id": "mc-oiia-spinning-cat",
+   "name": "OIIA spinning cat",
+   "tags": [
+    "cat",
+    "spinning",
+    "oiia",
+    "chaos"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/mc-oiia-spinning-cat.mp4",
+   "seconds": 6.0,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-nD7QFK4axJE",
+   "url": "https://archive.org/download/youtube-nD7QFK4axJE/nD7QFK4axJE.webm",
+   "sha256": "b92b3fabddafe25098eb8320c505726c5da59a7e27f5843fc0ac1b891a01b650",
+   "start": 0.0,
+   "end": 6.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-skibidi-toilet",
+   "name": "Skibidi Toilet",
+   "tags": [
+    "skibidi",
+    "toilet",
+    "head",
+    "brainrot"
+   ],
+   "mood": "funny",
+   "use": "cutaway",
+   "file": "clips/mc-skibidi-toilet.mp4",
+   "seconds": 7.6,
+   "tier": "original",
+   "page": "https://archive.org/details/skibidi_202401",
+   "url": "https://archive.org/download/skibidi_202401/Skibidi%20Toilet/skibidi%20toilet%20%281920p_30fps_H264-128kbit_AAC%29.mp4",
+   "sha256": "0c57a69607ed2659a6074e831ea872527e095c3a1216d2ca0300f0760c2975cd",
+   "start": 2.8,
+   "end": 10.4,
+   "risk": "high"
+  },
+  {
+   "id": "mc-huh-cat",
+   "name": "Huh cat",
+   "tags": [
+    "cat",
+    "huh",
+    "confused",
+    "stare"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/mc-huh-cat.mp4",
+   "seconds": 7.5,
+   "tier": "original",
+   "page": "https://archive.org/details/huh-cat",
+   "url": "https://archive.org/download/huh-cat/%27%27Huh%27%27%20cat.mp4",
+   "sha256": "ecf04fe4ccb9e478051ea5dd3bb12792bc6b38d9e36594db76c76fa84acf10e9",
+   "start": 0.5,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-emotional-damage",
+   "name": "Emotional damage",
+   "tags": [
+    "steven he",
+    "emotional damage",
+    "roast",
+    "kick"
+   ],
+   "mood": "funny",
+   "use": "punchline",
+   "file": "clips/mc-emotional-damage.mp4",
+   "seconds": 3.25,
+   "tier": "original",
+   "page": "https://archive.org/details/emotional-damage_202308",
+   "url": "https://archive.org/download/emotional-damage_202308/Emotional%20damage.mp4",
+   "sha256": "08cc00346f64c4a5201200a2b6c671b796e31683c61b7009be61b2c432365bc7",
+   "start": 0.25,
+   "end": 3.5,
+   "risk": "high"
+  },
+  {
+   "id": "mc-directed-by-robert-b-weide",
+   "name": "Directed by Robert B. Weide",
+   "tags": [
+    "credits",
+    "curb",
+    "ending",
+    "fail"
+   ],
+   "mood": "awkward",
+   "use": "ending",
+   "file": "clips/mc-directed-by-robert-b-weide.mp4",
+   "seconds": 6.3,
+   "tier": "original",
+   "page": "https://archive.org/details/directed-by-robert-b.-weide-720-p-hd",
+   "url": "https://archive.org/download/directed-by-robert-b.-weide-720-p-hd/Directed%20by%20Robert%20B.%20Weide%28720P_HD%29.mp4",
+   "sha256": "7a9334381e1ae11030c54955896bc740ba0a5e1592fed13ee4356c7d05a9a676",
+   "start": 0.5,
+   "end": 6.8,
+   "risk": "high"
+  },
+  {
+   "id": "gs-shia-just-do-it",
+   "name": "Shia LaBeouf: Just do it",
+   "tags": [
+    "shia",
+    "motivation",
+    "just do it",
+    "yell"
+   ],
+   "mood": "hype",
+   "use": "reaction",
+   "file": "clips/gs-shia-just-do-it.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/shia-labeouf-just-do-it",
+   "url": "https://archive.org/download/shia-labeouf-just-do-it/Shia%20LaBeouf%20%27Just%20Do%20It%27%20Motivational%20Speech%20%28Original%20Video%20by%20LaBeouf%2C%20R%C3%B6nkk%C3%B6%20%26%20Turner%29-ZXsQAXx_ao0.mkv",
+   "sha256": "a90314aee7f7f6caace0582ba4b8439123f769b2f3e6f9580c6c78e2a7a80cb5",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high",
+   "key": {
+    "screen": "green",
+    "color": "0x589F6F",
+    "similarity": 0.03,
+    "blend": 0.015
+   }
+  },
+  {
+   "id": "gs-vibing-cat",
+   "name": "Vibing cat",
+   "tags": [
+    "cat",
+    "vibing",
+    "nodding",
+    "music"
+   ],
+   "mood": "cool",
+   "use": "reaction",
+   "file": "clips/gs-vibing-cat.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/mr-bean-waiting",
+   "url": "https://archive.org/download/mr-bean-waiting/cat%20dance.mp4",
+   "sha256": "78036470b768166096abdd8f2ad3421b50277a4535c925c56f663213249ae1e7",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-bing-chilling",
+   "name": "Bing chilling",
+   "tags": [
+    "john cena",
+    "ice cream",
+    "bing chilling",
+    "chinese"
+   ],
+   "mood": "funny",
+   "use": "cutaway",
+   "file": "clips/mc-bing-chilling.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/john-cena-bing-chilling",
+   "url": "https://archive.org/download/john-cena-bing-chilling/John-Cena-Bing-Chilling.mp4",
+   "sha256": "c5f782a89bad7f14ceb3b52d050030b21af15a68d701b0dfaadd652128862af9",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-confused-travolta",
+   "name": "Confused Travolta",
+   "tags": [
+    "travolta",
+    "confused",
+    "looking around",
+    "lost"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/mc-confused-travolta.mp4",
+   "seconds": 3.5,
+   "tier": "original",
+   "page": "https://archive.org/details/what-huh-1",
+   "url": "https://archive.org/download/what-huh-1/what-huh%20%281%29.MP4",
+   "sha256": "acde31f7bdbd9b3e0f8f0fce70ac9b9b0a3a58608d4b2527481e6840187686dc",
+   "start": 0.0,
+   "end": 3.5,
+   "risk": "high"
+  },
+  {
+   "id": "mc-get-stick-bugged",
+   "name": "Get stick bugged",
+   "tags": [
+    "stick bug",
+    "bait",
+    "prank",
+    "dance"
+   ],
+   "mood": "funny",
+   "use": "punchline",
+   "file": "clips/mc-get-stick-bugged.mp4",
+   "seconds": 8.2,
+   "tier": "original",
+   "page": "https://archive.org/details/get-stick-bugged-lol-720p-30fps-h-264-152kbit-aac",
+   "url": "https://archive.org/download/get-stick-bugged-lol-720p-30fps-h-264-152kbit-aac/Get%20Stick%20Bugged%20lol%20%28720p_30fps_H264-152kbit_AAC%29.mp4",
+   "sha256": "1a699cee3c1d05524e5bf9fbe50d037874b4ee3484d50e5f9ef89940b820cf70",
+   "start": 0.0,
+   "end": 8.2,
+   "risk": "high"
+  },
+  {
+   "id": "mc-spongebob-time-card",
+   "name": "SpongeBob time cards",
+   "tags": [
+    "spongebob",
+    "later",
+    "time skip",
+    "narrator"
+   ],
+   "mood": "funny",
+   "use": "transition",
+   "file": "clips/mc-spongebob-time-card.mp4",
+   "seconds": 4.2,
+   "tier": "original",
+   "page": "https://archive.org/details/mr-bean-waiting",
+   "url": "https://archive.org/download/mr-bean-waiting/A%20few%20moments%20later%20%26%20more.mp4",
+   "sha256": "23fc32dd98666d7527c48c6245f33f0361ee9eec501e787ef9cebaf20f2fd631",
+   "start": 0.0,
+   "end": 4.2,
+   "risk": "high"
+  },
+  {
+   "id": "mc-chipi-chipi-cat",
+   "name": "Chipi chipi chapa chapa cat",
+   "tags": [
+    "cat",
+    "chipi chipi",
+    "dubidubidu",
+    "jumping"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/mc-chipi-chipi-cat.mp4",
+   "seconds": 7.8,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-KSXdqmCusmY",
+   "url": "https://archive.org/download/youtube-KSXdqmCusmY/KSXdqmCusmY.webm",
+   "sha256": "5e07cdc6def392f9b9046ac2b4d35cf96a65e249c7438fcc8db4b978e5cb5d95",
+   "start": 1.2,
+   "end": 9.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-dramatic-chipmunk",
+   "name": "Dramatic chipmunk",
+   "tags": [
+    "chipmunk",
+    "dramatic",
+    "zoom",
+    "stare"
+   ],
+   "mood": "shock",
+   "use": "reaction",
+   "file": "clips/mc-dramatic-chipmunk.mp4",
+   "seconds": 5.5,
+   "tier": "original",
+   "page": "https://archive.org/details/dramaticchipmunk",
+   "url": "https://archive.org/download/dramaticchipmunk/Dramatic%20Chipmunk.mp4",
+   "sha256": "b8f9d488b65f7e7bd865f3d9646218a0abebddafbc5a3bf8814faf53f4cfc25a",
+   "start": 0.0,
+   "end": 5.5,
+   "risk": "high"
+  },
+  {
+   "id": "mc-why-you-always-lying",
+   "name": "Why you always lying",
+   "tags": [
+    "vine",
+    "lying",
+    "dance",
+    "callout"
+   ],
+   "mood": "funny",
+   "use": "punchline",
+   "file": "clips/mc-why-you-always-lying.mp4",
+   "seconds": 9.6,
+   "tier": "original",
+   "page": "https://archive.org/details/why-you-always-lying-vine",
+   "url": "https://archive.org/download/why-you-always-lying-vine/Why%20You%20Always%20Lying%20Vine.mp4",
+   "sha256": "e529e6be0ded90ba5fe0ad7e8b5fea701fdcb8205464c86d15334a88565b979b",
+   "start": 0.0,
+   "end": 9.6,
+   "risk": "high"
+  },
+  {
+   "id": "mc-keyboard-cat",
+   "name": "Keyboard cat",
+   "tags": [
+    "cat",
+    "keyboard",
+    "piano",
+    "play off"
+   ],
+   "mood": "funny",
+   "use": "ending",
+   "file": "clips/mc-keyboard-cat.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/OriginalKeyboardCat",
+   "url": "https://archive.org/download/OriginalKeyboardCat/Original%20Keyboard%20Cat%21.mp4",
+   "sha256": "e43f4267c3945e62f1ae40377c46618006539618e2cd2d3f5787ef1511932eef",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-metal-pipe",
+   "name": "Metal pipe falling",
+   "tags": [
+    "metal pipe",
+    "clang",
+    "sound",
+    "fall"
+   ],
+   "mood": "shock",
+   "use": "punchline",
+   "file": "clips/mc-metal-pipe.mp4",
+   "seconds": 4.5,
+   "tier": "original",
+   "page": "https://archive.org/details/youtube-fZIH1SnS--4",
+   "url": "https://archive.org/download/youtube-fZIH1SnS--4/fZIH1SnS--4.mp4",
+   "sha256": "bf6863438602fa0260d6b7d52434c296e5a4e282f286c8f2f94376391a0c6609",
+   "start": 0.0,
+   "end": 4.5,
+   "risk": "high"
+  },
+  {
+   "id": "mc-youve-been-gnomed",
+   "name": "You've been gnomed",
+   "tags": [
+    "gnome",
+    "prank",
+    "gnomed",
+    "bait"
+   ],
+   "mood": "funny",
+   "use": "punchline",
+   "file": "clips/mc-youve-been-gnomed.mp4",
+   "seconds": 5.0,
+   "tier": "original",
+   "page": "https://archive.org/details/gnomed",
+   "url": "https://archive.org/download/gnomed/beengnomed.mp4",
+   "sha256": "b88f7b23fa8768912e9badf7ed4a6ebe9474a3530182b8cbebfee3bb07cd66cf",
+   "start": 6.0,
+   "end": 11.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-dancing-toothless",
+   "name": "Dancing Toothless",
+   "tags": [
+    "toothless",
+    "dragon",
+    "dance",
+    "driftveil"
+   ],
+   "mood": "wholesome",
+   "use": "transition",
+   "file": "clips/mc-dancing-toothless.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/dancing-toothless",
+   "url": "https://archive.org/download/dancing-toothless/Screen%20recording%202026-02-27%209.03.30%20PM.webm",
+   "sha256": "33deba18862eb0df609c16612948459a716a916b0980341b10ada6d34695272c",
+   "start": 0.0,
+   "end": 8.0,
+   "risk": "high"
+  },
+  {
+   "id": "mc-erm-what-the-sigma",
+   "name": "Erm what the sigma",
+   "tags": [
+    "squidward",
+    "spongebob",
+    "sigma",
+    "brainrot"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/mc-erm-what-the-sigma.mp4",
+   "seconds": 6.15,
+   "tier": "original",
+   "page": "https://archive.org/details/spunchbobWhatTheSigma",
+   "url": "https://archive.org/download/spunchbobWhatTheSigma/erm%20what%20the%20sigma.mp4",
+   "sha256": "5dfed65900dabf167bdc219f6ad0d183425c2599504a574c471b78640ba8f006",
+   "start": 0.0,
+   "end": 6.15,
+   "risk": "high"
+  },
+  {
+   "id": "mc-harlem-shake",
+   "name": "Harlem Shake drop",
+   "tags": [
+    "harlem shake",
+    "drop",
+    "crowd",
+    "chaos"
+   ],
+   "mood": "hype",
+   "use": "transition",
+   "file": "clips/mc-harlem-shake.mp4",
+   "seconds": 8.0,
+   "tier": "original",
+   "page": "https://archive.org/details/KNET_Harlem_Shake",
+   "url": "https://archive.org/download/KNET_Harlem_Shake/KNET_Harlem_Shake.mp4",
+   "sha256": "10d09ac8ca3c9aac01b1c187fe3f045d2dd478f4816db711b5fac7451ab8c2eb",
+   "start": 12.5,
+   "end": 20.5,
+   "risk": "high"
+  },
+  {
+   "id": "mc-amogus",
+   "name": "Amogus",
+   "tags": [
+    "among us",
+    "amogus",
+    "sus",
+    "crewmate"
+   ],
+   "mood": "funny",
+   "use": "reaction",
+   "file": "clips/mc-amogus.mp4",
+   "seconds": 5.0,
+   "tier": "original",
+   "page": "https://archive.org/details/amogus-5gh-68aw41-1080p",
+   "url": "https://archive.org/download/amogus-5gh-68aw41-1080p/AMOGUS_5gh68a1_1080p.mp4",
+   "sha256": "d97f1c7fd45ec9e33780b4bfbc95a5899d91d15b828ab5685eeb6ce50b0423e4",
+   "start": 2.4,
+   "end": 7.4,
+   "risk": "high"
+  },
+  {
+   "id": "gs-surprised-cat",
+   "name": "Surprised cat",
+   "tags": [
+    "cat",
+    "surprised",
+    "stare"
+   ],
+   "mood": "shock",
+   "use": "reaction",
+   "file": "clips/gs-surprised-cat.mp4",
+   "seconds": 8.84,
+   "tier": "original",
+   "page": "https://archive.org/details/cat-meme-stock",
+   "url": "https://archive.org/download/cat-meme-stock/%E7%B4%A0%E6%9D%90/download.mcgi.mp4",
+   "sha256": "f015cd19c9b4fd3371289c729941d25b64a24b9960d6e08d810a2a3c81470926",
+   "start": 0.0,
+   "end": 8.84,
+   "risk": "high",
+   "key": {
+    "screen": "green",
+    "color": "0x00FF01",
+    "similarity": 0.08,
+    "blend": 0.04
+   }
+  },
+  {
+   "id": "gs-three-cats",
+   "name": "Three cats stare",
+   "tags": [
+    "cats",
+    "stare",
+    "trio"
+   ],
+   "mood": "awkward",
+   "use": "reaction",
+   "file": "clips/gs-three-cats.mp4",
+   "seconds": 8.4,
+   "tier": "original",
+   "page": "https://archive.org/details/meme-r-rmeme-meme",
+   "url": "https://archive.org/download/meme-r-rmeme-meme/%E5%B8%B8%E7%94%A8%E7%8C%ABmeme%E7%B4%A0%E6%9D%90%E6%9D%A5%E5%95%A6_%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0_%E5%81%B7%E7%AC%91R%E5%81%B7%E7%AC%91R%E6%98%AF%E8%B0%81%E8%BF%98%E6%B2%A1%E6%9C%89%E7%8C%ABmeme%E7%B4%A0%E6%9D%90%E5%91%A2_%E7%8C%ABmeme%E8%AF%9D%E9%A2%98_%E7%BB%BF%E5%B9%95%E7%B4%A0%E6%9D%90%E8%AF%9D.mp4",
+   "sha256": "d963de10c1d84d8e17f37afa6ab6e868b0121cf2506db7140d393818b469501c",
+   "start": 0.0,
+   "end": 8.4,
+   "risk": "high",
+   "key": {
+    "screen": "green",
+    "color": "0x22FA00",
+    "similarity": 0.11,
+    "blend": 0.055
+   }
   }
  ],
- "built": 1796689735,
- "version": 1796753931
+ "built": "2026-12-10T00:17:39Z",
+ "version": 1796753932
 }
