@@ -1,7 +1,7 @@
 {
-  "build": 74,
-  "version": "1.0.74",
-  "package": "style-editor-74.tar.gz",
-  "sha256": "df1494f1c1dd10417cb15916169db47e4cee6c8cddf3bf5a946502ecccade0eb",
-  "notes": "Shorts can now post themselves to YouTube: each new short gets a time at least 6 hours out, and you can Hold it, move it, or post it now from the home screen. If you were already signed in to YouTube, reconnect once so Hold works on shorts that are already up. Also includes hype batch 2."
+  "build": 75,
+  "version": "1.0.75",
+  "package": "style-editor-75.tar.gz",
+  "sha256": "80863c6f2e25b0e233e8582098ce115325eb660ae0a2dc988b6ef7e3e0c31c44",
+  "notes": "Style twin: the app now learns the fixes you keep making after its own edit (pauses you cut, how long memes and sounds stay, which way you nudge effects, how busy you like it, your look and caption settings) and makes the next shorts that way. The Style tab shows how much of its edit you kept on your last 5 shorts. Every learned change has an Undo."
 }
