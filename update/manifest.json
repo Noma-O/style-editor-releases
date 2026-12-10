@@ -1,7 +1,7 @@
 {
-  "build": 84,
-  "version": "1.0.84",
-  "package": "style-editor-84.tar.gz",
-  "sha256": "9edb9ca6c1708dfdc1cc0393da654d047932c8396ef3be03bd8d3553eb4cd2f1",
-  "notes": "More effects (blur, distortion, lightning, VHS, strobe, invert), real transitions on cuts (zoom, spin, blur, flash, glitch, whip, dip to black), keyframes for layers, and shape masks for pictures and clips."
+  "build": 86,
+  "version": "1.0.86",
+  "package": "style-editor-86.tar.gz",
+  "sha256": "b755e92789f6c7cf8f8283baaff357a5bbd130c43bb5687c461c9e40ad6eeecf",
+  "notes": "Directed clipping: type what you want clipped (\"only the part about my car\", \"3 clips of my best reactions\") before Make shorts."
 }
