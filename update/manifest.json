@@ -1,7 +1,7 @@
 {
-  "build": 82,
-  "version": "1.0.82",
-  "package": "style-editor-82.tar.gz",
-  "sha256": "37355aa92aae7ee989341c2e6090ec555ab8781494d3696920ed2c9ea63b2093",
-  "notes": "Auto B-roll: photos of things you name, free and credited. Every Make shorts run is its own project. Full-screen meme clips only on a beat and only when they fit (new Style setting: green screens first, mix, or video clips first). Meme sounds ring out long enough to be recognised."
+  "build": 84,
+  "version": "1.0.84",
+  "package": "style-editor-84.tar.gz",
+  "sha256": "9edb9ca6c1708dfdc1cc0393da654d047932c8396ef3be03bd8d3553eb4cd2f1",
+  "notes": "More effects (blur, distortion, lightning, VHS, strobe, invert), real transitions on cuts (zoom, spin, blur, flash, glitch, whip, dip to black), keyframes for layers, and shape masks for pictures and clips."
 }
