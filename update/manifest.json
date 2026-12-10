@@ -1,7 +1,7 @@
 {
-  "build": 88,
-  "version": "1.0.88",
-  "package": "style-editor-88.tar.gz",
-  "sha256": "4e3977759b57488a8797193a340bc1ac461c8c806bacf442d43540c8b1dc84e0",
-  "notes": "Style matcher: drop in another creator's video on the Style page; each part is matched to the closest setting, gaps are named, apply or save as a new style"
+  "build": 89,
+  "version": "1.0.89",
+  "package": "style-editor-89.tar.gz",
+  "sha256": "d7a20802893fa80760760d79584cb2a7f9a932f3ce1d81536ce8bda728d36ba3",
+  "notes": "Speaker colours: each person's captions in their own colour, named once and recognised in every video"
 }
