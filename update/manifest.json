@@ -1,7 +1,7 @@
 {
-  "build": 87,
-  "version": "1.0.87",
-  "package": "style-editor-87.tar.gz",
-  "sha256": "7f28e6bbee3236d7a03b039332d23eeb7412907d55d40e467c79f7b1a45b6343",
-  "notes": "Storyboard mode (switch it on in Style): hook, rise, climax and payoff cards for every short, edited with the AI helper."
+  "build": 88,
+  "version": "1.0.88",
+  "package": "style-editor-88.tar.gz",
+  "sha256": "4e3977759b57488a8797193a340bc1ac461c8c806bacf442d43540c8b1dc84e0",
+  "notes": "Style matcher: drop in another creator's video on the Style page; each part is matched to the closest setting, gaps are named, apply or save as a new style"
 }
