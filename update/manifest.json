@@ -1,7 +1,7 @@
 {
-  "build": 76,
-  "version": "1.0.76",
-  "package": "style-editor-76.tar.gz",
-  "sha256": "0cd0985074c0d445d9124d6985f896693e654269353d4071186a7b69149e6ff0",
-  "notes": "Animated captions: seven caption looks (pop, bounce, karaoke, box, one word, hype), green/red/yellow colours for meaning words, and the hook title can fade, pop or slide in"
+  "build": 78,
+  "version": "1.0.78",
+  "package": "style-editor-78.tar.gz",
+  "sha256": "fb28120da4c0d1ec18448ad4e02a2b7a51e9697a1794d00e6905c79b6e3dd976",
+  "notes": "What keeps viewers watching: after a short goes live, the app reads YouTube's numbers, shows where viewers left and what was on screen, and suggests style changes the numbers back up (reconnect YouTube once)"
 }
