@@ -1,7 +1,7 @@
 {
-  "build": 69,
-  "version": "1.0.69",
-  "package": "style-editor-69.tar.gz",
-  "sha256": "abce2eb0f5aa9cfc9a22eaa0c58fe6c1726b8648028386a497be8145e67012eb",
-  "notes": "Fixes Make shorts stopping with an FFmpeg error when a meme clip had no sound of its own. Also in this update: sound effects play just their punch, and you can drag or type a sound's length."
+  "build": 72,
+  "version": "1.0.72",
+  "package": "style-editor-72.tar.gz",
+  "sha256": "b6eecd46af8c772322d61178dc2e5fd0c3e182a5f98e677696c3cdb33fd53f5d",
+  "notes": "More hype: glitch, whip, fisheye lean-in, speed ramps over quiet moments, glowing emoji stickers and a colour look per short. Fixed: punch-ins and push-ins now zoom where they aim (they used to drift to the top-left corner), and the yell punch really shakes."
 }
