@@ -1,7 +1,7 @@
 {
-  "build": 140,
-  "version": "1.0.140",
-  "package": "style-editor-140.tar.gz",
-  "sha256": "941c5c3515a7a90012e26ec648508021750ea8314ad57a3ab82430387f44d46d",
-  "notes": "Facecam picks the streamer's own cam; shorts stop before the host's next question; sounds, memes and emojis come through again; old Claude notes no longer reach the app's AI"
+  "build": 169,
+  "version": "1.0.169",
+  "package": "style-editor-169.tar.gz",
+  "sha256": "775917c3bd4b1d1cbe9d95985c6cf97a5309dab16d0f4f027a5e56c373186f2f",
+  "notes": "The redesigned app: Review inbox, Settings page, pinned edits with put-back, and reasons on every automatic edit. Also: fewer leftover old-style rules, a kept silence needs a real reaction, and sound drop-outs fixed."
 }
