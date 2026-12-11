@@ -1,7 +1,7 @@
 {
-  "build": 94,
-  "version": "1.0.94",
-  "package": "style-editor-94.tar.gz",
-  "sha256": "7bbc81fa2c30028b74a9d7f636f99c5861ecbb947e4f8dc6d9c669935e2040a2",
-  "notes": "Shorts breathe: extras only on real moments, nothing cut short, well-known memes first, flash-safe"
+  "build": 99,
+  "version": "1.0.99",
+  "package": "style-editor-99.tar.gz",
+  "sha256": "75a6f2b628212618aebe85e1cab4ea96178a5904002a7a3dc1530dccfaaaeffd",
+  "notes": "New editor layout: much bigger preview, one tool at a time, settings for what you select"
 }
