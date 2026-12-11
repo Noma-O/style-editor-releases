@@ -1,7 +1,7 @@
 {
-  "build": 117,
-  "version": "1.0.117",
-  "package": "style-editor-117.tar.gz",
-  "sha256": "40b65be48c0551c90d6939fc081db6bb658844bc25d35922327a0c14b9a76137",
-  "notes": "Your voice is kept in every short, however far into a long recording the moment is (Macs lost it past about 50 minutes). Each export now checks the voice is there."
+  "build": 140,
+  "version": "1.0.140",
+  "package": "style-editor-140.tar.gz",
+  "sha256": "941c5c3515a7a90012e26ec648508021750ea8314ad57a3ab82430387f44d46d",
+  "notes": "Facecam picks the streamer's own cam; shorts stop before the host's next question; sounds, memes and emojis come through again; old Claude notes no longer reach the app's AI"
 }
