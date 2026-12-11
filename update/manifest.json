@@ -1,7 +1,7 @@
 {
-  "build": 193,
-  "version": "1.0.193",
-  "package": "style-editor-193.tar.gz",
-  "sha256": "b69296d009d2860e0c7ebf17d4314fff77e87a83b5df2f3f3ec098904a2486fc",
-  "notes": "Interview shorts end on the payoff instead of running into the next question: who's talking is now worked out from each line over the whole recording (98% of words right). Emoji stickers land on the word they show, every automatic edit keeps its reason, and hiding a caption word no longer moves the zooms."
+  "build": 197,
+  "version": "1.0.197",
+  "package": "style-editor-197.tar.gz",
+  "sha256": "a154f2b8fe08132b35c8149f3f06666ecf29a8655d216be134a84cd6263a5781",
+  "notes": "Memes: side memes fit beside talk and land on their line; ending gags end the short; stream shorts never end on the next line's first word; a Publish panel glitch fixed."
 }
