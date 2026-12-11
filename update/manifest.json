@@ -1,7 +1,7 @@
 {
-  "build": 188,
-  "version": "1.0.188",
-  "package": "style-editor-188.tar.gz",
-  "sha256": "df1f29d8020890b1d4704c5365cab69cbcda73146120c18c8e2d5ae60186bce4",
-  "notes": "The redesigned app: an Activity page with a job queue (Make shorts runs one after another, with a Mac notification when shorts are ready), the whole recording view, the script panel (hide a caption word without cutting the voice), Review and Settings pages, an effects browser that says when to use each effect, and reasons shown for every edit."
+  "build": 193,
+  "version": "1.0.193",
+  "package": "style-editor-193.tar.gz",
+  "sha256": "b69296d009d2860e0c7ebf17d4314fff77e87a83b5df2f3f3ec098904a2486fc",
+  "notes": "Interview shorts end on the payoff instead of running into the next question: who's talking is now worked out from each line over the whole recording (98% of words right). Emoji stickers land on the word they show, every automatic edit keeps its reason, and hiding a caption word no longer moves the zooms."
 }
