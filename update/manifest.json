@@ -1,7 +1,7 @@
 {
-  "build": 169,
-  "version": "1.0.169",
-  "package": "style-editor-169.tar.gz",
-  "sha256": "775917c3bd4b1d1cbe9d95985c6cf97a5309dab16d0f4f027a5e56c373186f2f",
-  "notes": "The redesigned app: Review inbox, Settings page, pinned edits with put-back, and reasons on every automatic edit. Also: fewer leftover old-style rules, a kept silence needs a real reaction, and sound drop-outs fixed."
+  "build": 188,
+  "version": "1.0.188",
+  "package": "style-editor-188.tar.gz",
+  "sha256": "df1f29d8020890b1d4704c5365cab69cbcda73146120c18c8e2d5ae60186bce4",
+  "notes": "The redesigned app: an Activity page with a job queue (Make shorts runs one after another, with a Mac notification when shorts are ready), the whole recording view, the script panel (hide a caption word without cutting the voice), Review and Settings pages, an effects browser that says when to use each effect, and reasons shown for every edit."
 }
