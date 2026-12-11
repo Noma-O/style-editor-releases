@@ -1,7 +1,7 @@
 {
-  "build": 99,
-  "version": "1.0.99",
-  "package": "style-editor-99.tar.gz",
-  "sha256": "75a6f2b628212618aebe85e1cab4ea96178a5904002a7a3dc1530dccfaaaeffd",
-  "notes": "New editor layout: much bigger preview, one tool at a time, settings for what you select"
+  "build": 104,
+  "version": "1.0.104",
+  "package": "style-editor-104.tar.gz",
+  "sha256": "aaca98ddbb8cabc358f364f7f89300beeb35a09d3505b82c1c623fac657f0f33",
+  "notes": "Every short now plays at the platforms' loudness (-14 LUFS, no crackle), and steady background noise (hum, hiss, fans) is taken out of your voice. Both can be switched off on the Style page under Sound."
 }
