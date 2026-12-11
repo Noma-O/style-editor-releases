@@ -1,7 +1,7 @@
 {
-  "build": 104,
-  "version": "1.0.104",
-  "package": "style-editor-104.tar.gz",
-  "sha256": "aaca98ddbb8cabc358f364f7f89300beeb35a09d3505b82c1c623fac657f0f33",
-  "notes": "Every short now plays at the platforms' loudness (-14 LUFS, no crackle), and steady background noise (hum, hiss, fans) is taken out of your voice. Both can be switched off on the Style page under Sound."
+  "build": 117,
+  "version": "1.0.117",
+  "package": "style-editor-117.tar.gz",
+  "sha256": "40b65be48c0551c90d6939fc081db6bb658844bc25d35922327a0c14b9a76137",
+  "notes": "Your voice is kept in every short, however far into a long recording the moment is (Macs lost it past about 50 minutes). Each export now checks the voice is there."
 }
