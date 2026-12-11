@@ -1,7 +1,7 @@
 {
-  "build": 197,
-  "version": "1.0.197",
-  "package": "style-editor-197.tar.gz",
-  "sha256": "a154f2b8fe08132b35c8149f3f06666ecf29a8655d216be134a84cd6263a5781",
-  "notes": "Memes: side memes fit beside talk and land on their line; ending gags end the short; stream shorts never end on the next line's first word; a Publish panel glitch fixed."
+  "build": 221,
+  "version": "1.0.221",
+  "package": "style-editor-221.tar.gz",
+  "sha256": "1e2ef113c984ce37db670c07581cc834d360a1d0d6d5b4b8da9281841fdbc186",
+  "notes": "Workspaces: each one has its own YouTube channel, people and library copies. Fixes: the trash no longer empties old files after the move, renaming a voice no longer renames another person, colour chips and the setup page."
 }
