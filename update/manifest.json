@@ -1,7 +1,7 @@
 {
-  "build": 533,
-  "version": "1.0.533",
-  "package": "style-editor-533.tar.gz",
-  "sha256": "bebc54b178c250994c0b21fc33cdff7c0edef524a69543db0e369ee6460ec081",
-  "notes": "Build 533: instant replay on stream shorts, cold open check, picks without Claude marked, long recordings read in parts, endings no longer cut short by re-heard words, listen-again copies fixed"
+  "build": 563,
+  "version": "1.0.563",
+  "package": "style-editor-563.tar.gz",
+  "sha256": "7484fc9dee764c7c78ae3858d6ac1c6a57eed9856e649b4256b4b94a8991975e",
+  "notes": "Steady (smooth out shaky footage); podcast memes on close faces; endings after silent clips; instant replay level measured and never cutting a word; sign-in storage line fix"
 }
