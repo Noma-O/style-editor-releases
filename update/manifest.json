@@ -1,7 +1,7 @@
 {
-  "build": 453,
-  "version": "1.0.453",
-  "package": "style-editor-453.tar.gz",
-  "sha256": "1af6106b2625ada53aae6b4eb0a49ec42a75b4e99565ff331464a04ee05ecee6",
-  "notes": "Shorts now start where the question starts, never on a reply. Hook titles only replace the hook card when they're big enough to read. New editing tools: colour looks and sliders, flip, follow a face or a thing, templates, motion titles, stream layouts, Read aloud voices. Copyright-claim watch, safer local server, a failed export no longer stops the batch, auto music stops with the short. Glitch effect removed."
+  "build": 533,
+  "version": "1.0.533",
+  "package": "style-editor-533.tar.gz",
+  "sha256": "bebc54b178c250994c0b21fc33cdff7c0edef524a69543db0e369ee6460ec081",
+  "notes": "Build 533: instant replay on stream shorts, cold open check, picks without Claude marked, long recordings read in parts, endings keep the other person's reaction, listen-again copies fixed"
 }
