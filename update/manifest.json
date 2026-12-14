@@ -1,7 +1,7 @@
 {
-  "build": 563,
-  "version": "1.0.563",
-  "package": "style-editor-563.tar.gz",
-  "sha256": "7484fc9dee764c7c78ae3858d6ac1c6a57eed9856e649b4256b4b94a8991975e",
-  "notes": "Steady (smooth out shaky footage); podcast memes on close faces; endings after silent clips; instant replay level measured and never cutting a word; sign-in storage line fix"
+  "build": 577,
+  "version": "1.0.577",
+  "package": "style-editor-577.tar.gz",
+  "sha256": "3f144bc5e90e2aa291a635b05fc263449e6a840450414fefe3479033a1e5f4e7",
+  "notes": "Silent ending memes hold over the music; hook titles stay readable on busy pictures; letterboxed tall videos are cropped to the picture; tests run only when started by hand."
 }
