@@ -1,7 +1,7 @@
 {
-  "build": 600,
-  "version": "1.0.600",
-  "package": "style-editor-600.tar.gz",
-  "sha256": "2667253e13eccdeee61d4c6ed97c8a554ed11cb339dfb04ad03330c1d9f1f5dc",
-  "notes": "Release A: sign in to Claude inside the app (no Terminal), brand kit (colours, font, logo), people remembered with their running jokes, faces suggest who is talking, talking-head and podcast picks end on the bit, honest privacy notes"
+  "build": 650,
+  "version": "1.0.650",
+  "package": "style-editor-650.tar.gz",
+  "sha256": "f91b466e7e51fdda48a135b6a34a86110d469dc06f23e8f8b967ef9e8f8bb8b4",
+  "notes": "Release B: picks end on the point for one person talking, quick comebacks stay in, memes on the beat they were meant for, first-run sample project, and the groundwork for a website version (accounts, monthly limit, download my data)"
 }
