@@ -1,7 +1,7 @@
 {
-  "build": 577,
-  "version": "1.0.577",
-  "package": "style-editor-577.tar.gz",
-  "sha256": "3f144bc5e90e2aa291a635b05fc263449e6a840450414fefe3479033a1e5f4e7",
-  "notes": "Silent ending memes hold over the music; hook titles stay readable on busy pictures; letterboxed tall videos are cropped to the picture; tests run only when started by hand."
+  "build": 600,
+  "version": "1.0.600",
+  "package": "style-editor-600.tar.gz",
+  "sha256": "2667253e13eccdeee61d4c6ed97c8a554ed11cb339dfb04ad03330c1d9f1f5dc",
+  "notes": "Release A: sign in to Claude inside the app (no Terminal), brand kit (colours, font, logo), people remembered with their running jokes, faces suggest who is talking, talking-head and podcast picks end on the bit, honest privacy notes"
 }
