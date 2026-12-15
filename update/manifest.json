@@ -1,7 +1,7 @@
 {
-  "build": 650,
-  "version": "1.0.650",
-  "package": "style-editor-650.tar.gz",
-  "sha256": "f91b466e7e51fdda48a135b6a34a86110d469dc06f23e8f8b967ef9e8f8bb8b4",
-  "notes": "Release B: picks end on the point for one person talking, quick comebacks stay in, memes on the beat they were meant for, first-run sample project, and the groundwork for a website version (accounts, monthly limit, download my data)"
+  "build": 687,
+  "version": "1.0.687",
+  "package": "style-editor-687.tar.gz",
+  "sha256": "0643af17e1d04dffea453853bf5b590dd9c8cfbfcca3fd4db67b735a98855be2",
+  "notes": "Release C2: shots and sound dropouts on every first export, a clean final check at sound dropouts, faster cut finder, picture memes that end the short, server upload and sample fixes"
 }
