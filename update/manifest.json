@@ -1,7 +1,7 @@
 {
-  "build": 695,
-  "version": "1.0.695",
-  "package": "style-editor-695.tar.gz",
-  "sha256": "6dc0a7eb8b38f36098daff343ca0f770f598b1fbc9b1521a8753b38790f6582d",
-  "notes": "Websites: a plain message when Claude can't be reached, and the sample project no longer counts against your storage. Settings shows how much space your account uses."
+  "build": 697,
+  "version": "1.0.697",
+  "package": "style-editor-697.tar.gz",
+  "sha256": "11bba69ddab1e5926473f0e89b9aef5a8dbe269249d268a64cc7d845ac48a6f4",
+  "notes": "Shorts are built around one punchline: the picker no longer runs on into the next bit or names the setup as the payoff"
 }
