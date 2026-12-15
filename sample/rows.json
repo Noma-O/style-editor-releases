@@ -1,0 +1,1401 @@
+[
+ {
+  "start": 8.47,
+  "end": 100.06,
+  "title": "The flop book that beat the bestseller",
+  "why": "He tells the whole story to camera with steady energy; the turn comes when the flop doubles the hit's sales.",
+  "first_words": "Have you heard the story of Touching the Void?",
+  "payoff": "10 years later actually doubled the sales of Into Thin Air, and even exceeded doubling those sales.",
+  "last_words": "has to be aware of today in the digital age.",
+  "keep_quiet": [],
+  "pacing": {
+   "mood": "calm",
+   "intensity": 0.45,
+   "max_pause_seconds": 0.35,
+   "zoom_scale": 1.1,
+   "reason": "a story told steadily"
+  },
+  "footage": "talking",
+  "footage_why": "this workspace is for one person talking",
+  "start_why": {
+   "rule": "first words",
+   "from": 8.52
+  },
+  "end_why": {
+   "rule": "last words",
+   "from": 100.06,
+   "voices": false,
+   "last_words_at": 100.06
+  },
+  "file": "01-the-flop-book-that-beat-the-bestseller.mp4",
+  "seed": 1,
+  "title_picks": [
+   {
+    "title": "underline",
+    "word": "long tail",
+    "t": 88.86,
+    "why": "names the idea the whole story was for"
+   }
+  ],
+  "dress_raw": {
+   "asked": {
+    "emoji": 2,
+    "sfx": 1,
+    "vfx": 1,
+    "meme": 1,
+    "title": 1
+   },
+   "placed": {
+    "emoji": 2,
+    "sfx": 1,
+    "vfx": 1,
+    "meme": 1
+   },
+   "dropped": {},
+   "dropped_at": [],
+   "span": [
+    8.47,
+    100.06
+   ],
+   "full_no_room": [],
+   "beats": 1,
+   "asked_on_beat": 1,
+   "asked_off_beat": 5,
+   "clean": 0,
+   "beats_skipped": 0,
+   "clean_beats": []
+  },
+  "effects": [
+   {
+    "type": "emoji",
+    "emoji": "🏔️",
+    "name": "🏔️",
+    "t": 17.3,
+    "seconds": 0.8,
+    "auto": true,
+    "on_word": 17.3,
+    "word": "mountains.",
+    "why": "names the Andes as it is said",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "sfx",
+    "name": "whoosh",
+    "t": 34.62,
+    "volume": 0.9,
+    "auto": true,
+    "fit": "hit",
+    "fit_why": "the story jumps a decade ahead",
+    "on_word": 34.62,
+    "word": "decade",
+    "why": "the story jumps a decade ahead",
+    "seconds": 0.12,
+    "len_why": "Claude: just the recognisable hit (the story jumps a decade ahead)"
+   },
+   {
+    "type": "emoji",
+    "emoji": "📈",
+    "name": "📈",
+    "t": 68.48,
+    "seconds": 0.81,
+    "auto": true,
+    "on_word": 68.48,
+    "word": "rise,",
+    "why": "sales rise, rise and rise",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "vfx",
+    "name": "zoom punch",
+    "t": 79.64,
+    "auto": true,
+    "on_word": 79.64,
+    "word": "doubled",
+    "why": "the emphasis on doubled, the twist of the story"
+   },
+   {
+    "type": "meme",
+    "meme": "pack-gs-explosion",
+    "name": "Explosion",
+    "t": 85.1,
+    "top": "",
+    "bottom": "",
+    "where": "auto",
+    "seconds": 2.39,
+    "auto": true,
+    "sid": "c889939f",
+    "fit": "hit",
+    "fit_why": "the payoff lands: the flop beat the bestseller twice over",
+    "why": "the payoff lands: the flop beat the bestseller twice over",
+    "len_why": "Claude: just the recognisable hit (the payoff lands: the flop beat the bestseller twice over)"
+   }
+  ],
+  "meme_suggestions": [
+   {
+    "id": "c889939f",
+    "status": "approved",
+    "auto": true,
+    "t": 85.1,
+    "meme": "pack-gs-explosion",
+    "name": "Explosion",
+    "kind": "video",
+    "source": "pack",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EXPLOSION_green_screen_(no_copyright)_-_the_chosen_one_(720p,_h264).webm",
+    "risk": "safe",
+    "risk_note": "Licensed clip (free to use: the credit goes into the description automatically). No claim expected.",
+    "top": "",
+    "bottom": "",
+    "where": "auto",
+    "seconds": 2.39,
+    "why": "the payoff lands: the flop beat the bestseller twice over"
+   }
+  ],
+  "extras_plan": {
+   "kept": 5,
+   "left_out": 0,
+   "why": {},
+   "hits": 14,
+   "left": []
+  },
+  "package": {
+   "titles": [
+    "The flop book that beat the bestseller",
+    "How a failed book doubled its rival 10 years later",
+    "This book flopped. Then it won.",
+    "The long tail, explained in one story",
+    "Why your old work can still blow up"
+   ],
+   "hooks": [
+    "This flop outsold the bestseller",
+    "It took 10 years to win",
+    "Your old work isn't dead"
+   ],
+   "description": "A book that barely sold ended up doubling the sales of the bestseller next to it, ten years later. The reason is the long tail.",
+   "hashtags": [
+    "#longtail",
+    "#marketing",
+    "#creators",
+    "#books",
+    "#business",
+    "#shorts"
+   ],
+   "title": "The flop book that beat the bestseller",
+   "hook": "This flop outsold the bestseller"
+  },
+  "adjust_auto": {
+   "why": {}
+  },
+  "hook_busy": 0.155,
+  "hook_plain": {
+   "why": "busy picture behind the title",
+   "busy": 0.155
+  },
+  "first_cut": {
+   "start": 8.47,
+   "end": 100.06,
+   "cuts": null,
+   "keep_quiet": [],
+   "effects": [
+    {
+     "type": "emoji",
+     "emoji": "🏔️",
+     "name": "🏔️",
+     "t": 17.3,
+     "seconds": 0.8,
+     "auto": true,
+     "on_word": 17.3,
+     "word": "mountains.",
+     "why": "names the Andes as it is said",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "sfx",
+     "name": "whoosh",
+     "t": 34.62,
+     "volume": 0.9,
+     "auto": true,
+     "fit": "hit",
+     "fit_why": "the story jumps a decade ahead",
+     "on_word": 34.62,
+     "word": "decade",
+     "why": "the story jumps a decade ahead",
+     "seconds": 0.12,
+     "len_why": "Claude: just the recognisable hit (the story jumps a decade ahead)"
+    },
+    {
+     "type": "emoji",
+     "emoji": "📈",
+     "name": "📈",
+     "t": 68.48,
+     "seconds": 0.81,
+     "auto": true,
+     "on_word": 68.48,
+     "word": "rise,",
+     "why": "sales rise, rise and rise",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "vfx",
+     "name": "zoom punch",
+     "t": 79.64,
+     "auto": true,
+     "on_word": 79.64,
+     "word": "doubled",
+     "why": "the emphasis on doubled, the twist of the story"
+    },
+    {
+     "type": "meme",
+     "meme": "pack-gs-explosion",
+     "name": "Explosion",
+     "t": 85.1,
+     "top": "",
+     "bottom": "",
+     "where": "auto",
+     "seconds": 2.39,
+     "auto": true,
+     "sid": "c889939f",
+     "fit": "hit",
+     "fit_why": "the payoff lands: the flop beat the bestseller twice over",
+     "why": "the payoff lands: the flop beat the bestseller twice over",
+     "len_why": "Claude: just the recognisable hit (the payoff lands: the flop beat the bestseller twice over)"
+    }
+   ],
+   "opening": null,
+   "layout": null,
+   "grade": null,
+   "grade_amount": null,
+   "adjust": null,
+   "flip": null,
+   "cutout": null,
+   "retouch": null,
+   "stabilize": null,
+   "template": null,
+   "caption_style": null,
+   "pacing": {
+    "mood": "calm",
+    "intensity": 0.45,
+    "max_pause_seconds": 0.35,
+    "zoom_scale": 1.1,
+    "reason": "a story told steadily"
+   },
+   "pacing_auto": null,
+   "music": null,
+   "zoom": null,
+   "zoom_scale": null,
+   "reframe": null,
+   "captions": null,
+   "layers": null,
+   "edl": null,
+   "view_fix": null,
+   "pip": null,
+   "hud_pins": null,
+   "made": 1797289739
+  },
+  "quiet_beats_kept": 0,
+  "views": [],
+  "music_used": "Easy Lemon",
+  "music_used_id": "km-easy-lemon",
+  "speakers": {
+   "voices": 0,
+   "colored_words": 0
+  },
+  "hook_seconds": 3.66,
+  "segments": 14,
+  "jump_cuts": 0,
+  "punch_ins": 7,
+  "punch_ins_held": 6,
+  "seconds_of_dead_air_cut": 0.0,
+  "flash_softened": null,
+  "timeline": [
+   [
+    8.52,
+    11.88,
+    3.36,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    11.88,
+    17.7,
+    5.82,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.6671
+   ],
+   [
+    17.7,
+    23.7,
+    6.0,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    23.7,
+    27.58,
+    3.88,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    27.58,
+    29.62,
+    2.04,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    29.62,
+    39.24,
+    9.62,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    39.24,
+    46.14,
+    6.9,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    46.14,
+    49.52,
+    3.38,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    49.52,
+    55.7,
+    6.18,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    55.7,
+    62.56,
+    6.86,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    62.56,
+    85.16,
+    22.6,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    85.16,
+    87.0,
+    1.84,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    87.0,
+    93.27,
+    6.27,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    93.27,
+    100.06,
+    6.79,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ]
+  ],
+  "length": 91.54,
+  "music_extra_ids": [],
+  "exported": {
+   "aspect": "9:16",
+   "size": 1080,
+   "fps": 30,
+   "quality": "standard",
+   "width": 1080,
+   "height": 1920
+  },
+  "reframed": true,
+  "layout_used": {
+   "kind": "camera",
+   "cam": null,
+   "top": 0.0,
+   "pip": null,
+   "side": null,
+   "game_x": null,
+   "pins": []
+  },
+  "cutout_used": {
+   "bg": null,
+   "behind": 0,
+   "retouch": 0,
+   "masked": false
+  },
+  "steady_used": null,
+  "titles_left_out": [],
+  "tiles_used": [],
+  "voice_check": {
+   "checked": 14,
+   "missing": [],
+   "match": 0.943
+  },
+  "meme_places": [
+   {
+    "t": 85.1,
+    "meme": "pack-gs-explosion",
+    "box": [
+     0.4021,
+     0.8167,
+     0.98,
+     1.0
+    ]
+   }
+  ],
+  "memes_full": [],
+  "memes_split": [],
+  "sound_levels": {
+   "master": true,
+   "lufs": -14.0,
+   "peak": -1.5,
+   "lra": 4.0,
+   "gain": 0.7,
+   "punch_kept": false,
+   "hits_above_voice": [
+    7.0,
+    7.0
+   ],
+   "before": {
+    "lufs": -14.1,
+    "peak": 0.3,
+    "lra": 4.5
+   },
+   "seconds": 4.2
+  },
+  "brand_used": null
+ },
+ {
+  "start": 120.14,
+  "end": 147.1,
+  "title": "Ask whose business model the advice is from",
+  "why": "Talking to camera with open hands; the tip lands as a question the viewer asks themselves.",
+  "first_words": "So I'm going to say this before I even get into explaining some of the things",
+  "payoff": "but can I find a model that works for me?",
+  "last_words": "but can I find a model that works for me?",
+  "keep_quiet": [],
+  "pacing": {
+   "mood": "calm",
+   "intensity": 0.4,
+   "max_pause_seconds": 0.35,
+   "zoom_scale": 1.1,
+   "reason": "one tip, plain delivery"
+  },
+  "footage": "talking",
+  "footage_why": "this workspace is for one person talking",
+  "end_why": {
+   "rule": "picker",
+   "from": 147.1,
+   "voices": false
+  },
+  "file": "02-ask-whose-business-model-the-advice-is-f.mp4",
+  "seed": 2,
+  "dress_raw": {
+   "asked": {
+    "emoji": 2,
+    "vfx": 1,
+    "sfx": 1
+   },
+   "placed": {
+    "emoji": 2,
+    "vfx": 1,
+    "sfx": 1
+   },
+   "dropped": {},
+   "dropped_at": [],
+   "span": [
+    120.14,
+    147.1
+   ],
+   "full_no_room": [],
+   "beats": 1,
+   "asked_on_beat": 2,
+   "asked_off_beat": 2,
+   "clean": 0,
+   "beats_skipped": 0,
+   "clean_beats": []
+  },
+  "effects": [
+   {
+    "type": "emoji",
+    "emoji": "👀",
+    "name": "👀",
+    "t": 124.22,
+    "seconds": 2.2,
+    "auto": true,
+    "on_word": 124.22,
+    "word": "aware",
+    "why": "the warning itself: always be aware",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "emoji",
+    "emoji": "💡",
+    "name": "💡",
+    "t": 146.5,
+    "seconds": 0.8,
+    "auto": true,
+    "on_word": 146.5,
+    "word": "works",
+    "why": "the answer: a model that works for you",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "sfx",
+    "name": "bell hit",
+    "t": 146.79,
+    "volume": 0.9,
+    "auto": true,
+    "fit": "full",
+    "fit_why": "the payoff line lands and nothing more is said",
+    "on_word": 146.9,
+    "word": "me?",
+    "why": "the payoff line lands and nothing more is said",
+    "seconds": 0.31,
+    "len_why": "Claude: plays out (the payoff line lands and nothing more is said)"
+   }
+  ],
+  "meme_suggestions": [],
+  "extras_plan": {
+   "kept": 3,
+   "left_out": 1,
+   "why": {
+    "no_room": 1
+   },
+   "hits": 4,
+   "left": [
+    {
+     "type": "vfx",
+     "t": 145.82,
+     "why": "no_room",
+     "what": "zoom punch",
+     "effect": {
+      "type": "vfx",
+      "name": "zoom punch",
+      "t": 145.82,
+      "on_word": 145.82,
+      "word": "find",
+      "why": "the turn to the question that is the point"
+     }
+    }
+   ]
+  },
+  "package": {
+   "titles": [
+    "Before you take advice, ask this",
+    "Whose business model is this advice from?",
+    "Advice that works for them may not work for you",
+    "The one question to ask about any advice",
+    "Find the model that works for you"
+   ],
+   "hooks": [
+    "Ask this before taking advice",
+    "Their advice fits their model",
+    "Does it work for you?"
+   ],
+   "description": "Advice always comes from someone's business model. Check whether that model fits your situation before you follow it.",
+   "hashtags": [
+    "#advice",
+    "#business",
+    "#entrepreneur",
+    "#creators",
+    "#mindset",
+    "#shorts"
+   ],
+   "title": "Before you take advice, ask this",
+   "hook": "Ask this before taking advice"
+  },
+  "adjust_auto": {
+   "why": {}
+  },
+  "hook_busy": 0.042,
+  "hook_plain": {
+   "why": "busy picture behind the title",
+   "busy": 0.042
+  },
+  "first_cut": {
+   "start": 120.14,
+   "end": 147.1,
+   "cuts": null,
+   "keep_quiet": [],
+   "effects": [
+    {
+     "type": "emoji",
+     "emoji": "👀",
+     "name": "👀",
+     "t": 124.22,
+     "seconds": 2.2,
+     "auto": true,
+     "on_word": 124.22,
+     "word": "aware",
+     "why": "the warning itself: always be aware",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "emoji",
+     "emoji": "💡",
+     "name": "💡",
+     "t": 146.5,
+     "seconds": 0.8,
+     "auto": true,
+     "on_word": 146.5,
+     "word": "works",
+     "why": "the answer: a model that works for you",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "sfx",
+     "name": "bell hit",
+     "t": 146.79,
+     "volume": 0.9,
+     "auto": true,
+     "fit": "full",
+     "fit_why": "the payoff line lands and nothing more is said",
+     "on_word": 146.9,
+     "word": "me?",
+     "why": "the payoff line lands and nothing more is said",
+     "seconds": 0.31,
+     "len_why": "Claude: plays out (the payoff line lands and nothing more is said)"
+    }
+   ],
+   "opening": null,
+   "layout": null,
+   "grade": null,
+   "grade_amount": null,
+   "adjust": null,
+   "flip": null,
+   "cutout": null,
+   "retouch": null,
+   "stabilize": null,
+   "template": null,
+   "caption_style": null,
+   "pacing": {
+    "mood": "calm",
+    "intensity": 0.4,
+    "max_pause_seconds": 0.35,
+    "zoom_scale": 1.1,
+    "reason": "one tip, plain delivery"
+   },
+   "pacing_auto": null,
+   "music": null,
+   "zoom": null,
+   "zoom_scale": null,
+   "reframe": null,
+   "captions": null,
+   "layers": null,
+   "edl": null,
+   "view_fix": null,
+   "pip": null,
+   "hud_pins": null,
+   "made": 1797289739
+  },
+  "quiet_beats_kept": 0,
+  "views": [],
+  "music_used": "Bossa Antigua",
+  "music_used_id": "km-bossa-antigua",
+  "speakers": {
+   "voices": 0,
+   "colored_words": 0
+  },
+  "hook_seconds": 3.0,
+  "segments": 4,
+  "jump_cuts": 0,
+  "punch_ins": 2,
+  "punch_ins_held": 2,
+  "seconds_of_dead_air_cut": 0.0,
+  "flash_softened": null,
+  "timeline": [
+   [
+    120.14,
+    127.98,
+    7.84,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    127.98,
+    129.66,
+    1.68,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    129.66,
+    135.88,
+    6.22,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    135.88,
+    147.1,
+    11.22,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ]
+  ],
+  "length": 26.96,
+  "music_extra_ids": [],
+  "exported": {
+   "aspect": "9:16",
+   "size": 1080,
+   "fps": 30,
+   "quality": "standard",
+   "width": 1080,
+   "height": 1920
+  },
+  "reframed": true,
+  "layout_used": {
+   "kind": "camera",
+   "cam": null,
+   "top": 0.0,
+   "pip": null,
+   "side": null,
+   "game_x": null,
+   "pins": []
+  },
+  "cutout_used": {
+   "bg": null,
+   "behind": 0,
+   "retouch": 0,
+   "masked": false
+  },
+  "steady_used": null,
+  "titles_left_out": [],
+  "tiles_used": [],
+  "voice_check": {
+   "checked": 4,
+   "missing": [],
+   "match": 0.94
+  },
+  "meme_places": [],
+  "memes_full": [],
+  "memes_split": [],
+  "sound_levels": {
+   "master": true,
+   "lufs": -14.1,
+   "peak": -1.5,
+   "lra": 3.4,
+   "gain": 1.6,
+   "punch_kept": false,
+   "hits_above_voice": [
+    6.4,
+    6.2
+   ],
+   "before": {
+    "lufs": -15.0,
+    "peak": -0.4,
+    "lra": 4.4
+   },
+   "seconds": 1.24
+  },
+  "brand_used": null
+ },
+ {
+  "start": 213.89,
+  "end": 285.76,
+  "title": "The masses don't love bad content",
+  "why": "He leans in as he takes apart a common belief and ends on the point about taste.",
+  "first_words": "Well, one of the things that people have assumed oftentimes",
+  "payoff": "But it's not necessarily a result based on everybody's taste.",
+  "last_words": "it's not necessarily a result based on everybody's taste.",
+  "keep_quiet": [],
+  "pacing": {
+   "mood": "calm",
+   "intensity": 0.5,
+   "max_pause_seconds": 0.3,
+   "zoom_scale": 1.12,
+   "reason": "an argument building to its point"
+  },
+  "footage": "talking",
+  "footage_why": "this workspace is for one person talking",
+  "start_why": {
+   "rule": "first words",
+   "from": 213.94
+  },
+  "end_why": {
+   "rule": "picker",
+   "from": 285.76,
+   "voices": false
+  },
+  "file": "03-the-masses-don-t-love-bad-content.mp4",
+  "seed": 3,
+  "dress_raw": {
+   "asked": {
+    "emoji": 2,
+    "sfx": 2,
+    "vfx": 1
+   },
+   "placed": {
+    "emoji": 2,
+    "sfx": 2,
+    "vfx": 1
+   },
+   "dropped": {},
+   "dropped_at": [],
+   "span": [
+    213.89,
+    285.76
+   ],
+   "full_no_room": [],
+   "beats": 1,
+   "asked_on_beat": 2,
+   "asked_off_beat": 3,
+   "clean": 0,
+   "beats_skipped": 0,
+   "clean_beats": []
+  },
+  "effects": [
+   {
+    "type": "emoji",
+    "emoji": "🙄",
+    "name": "🙄",
+    "t": 220.54,
+    "seconds": 2.2,
+    "auto": true,
+    "on_word": 220.54,
+    "word": "superficial",
+    "why": "the eye-roll take he is about to knock down",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "sfx",
+    "name": "scratch",
+    "t": 229.7,
+    "volume": 0.9,
+    "auto": true,
+    "fit": "hit",
+    "fit_why": "he turns it around: that is not entirely so",
+    "why": "he turns it around: that is not entirely so",
+    "seconds": 0.14,
+    "len_why": "Claude: just the recognisable hit (he turns it around: that is not entirely so)"
+   },
+   {
+    "type": "vfx",
+    "name": "zoom punch",
+    "t": 262.38,
+    "auto": true,
+    "on_word": 262.38,
+    "word": "better,",
+    "why": "the emphasis on way better"
+   },
+   {
+    "type": "emoji",
+    "emoji": "🎯",
+    "name": "🎯",
+    "t": 285.42,
+    "seconds": 0.8,
+    "auto": true,
+    "on_word": 285.42,
+    "word": "taste.",
+    "why": "the payoff: it is about taste",
+    "len_why": "for the line it reacts to"
+   },
+   {
+    "type": "sfx",
+    "name": "bell hit",
+    "t": 285.42,
+    "volume": 0.9,
+    "auto": true,
+    "fit": "full",
+    "fit_why": "the payoff line lands, the short ends",
+    "on_word": 285.42,
+    "word": "taste.",
+    "why": "the payoff line lands, the short ends",
+    "seconds": 0.34,
+    "len_why": "Claude: plays out (the payoff line lands, the short ends)"
+   }
+  ],
+  "meme_suggestions": [],
+  "extras_plan": {
+   "kept": 5,
+   "left_out": 0,
+   "why": {},
+   "hits": 14,
+   "left": []
+  },
+  "package": {
+   "titles": [
+    "The masses don't love bad content",
+    "Why 'worse' videos get more views",
+    "It's not bad taste, it's different taste",
+    "Stop judging what goes viral",
+    "Everyone likes basic stuff somewhere"
+   ],
+   "hooks": [
+    "People don't love bad content",
+    "Why worse videos win",
+    "It's taste, not quality"
+   ],
+   "description": "Hit songs and movies aren't popular because people love shallow content. Everyone is basic in some places and particular in others.",
+   "hashtags": [
+    "#contentcreation",
+    "#creators",
+    "#youtube",
+    "#taste",
+    "#marketing",
+    "#shorts"
+   ],
+   "title": "The masses don't love bad content",
+   "hook": "People don't love bad content"
+  },
+  "adjust_auto": {
+   "why": {}
+  },
+  "hook_busy": 0.031,
+  "hook_plain": {
+   "why": "busy picture behind the title",
+   "busy": 0.042,
+   "set": true
+  },
+  "first_cut": {
+   "start": 213.89,
+   "end": 285.76,
+   "cuts": null,
+   "keep_quiet": [],
+   "effects": [
+    {
+     "type": "emoji",
+     "emoji": "🙄",
+     "name": "🙄",
+     "t": 220.54,
+     "seconds": 2.2,
+     "auto": true,
+     "on_word": 220.54,
+     "word": "superficial",
+     "why": "the eye-roll take he is about to knock down",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "sfx",
+     "name": "scratch",
+     "t": 229.7,
+     "volume": 0.9,
+     "auto": true,
+     "fit": "hit",
+     "fit_why": "he turns it around: that is not entirely so",
+     "why": "he turns it around: that is not entirely so",
+     "seconds": 0.14,
+     "len_why": "Claude: just the recognisable hit (he turns it around: that is not entirely so)"
+    },
+    {
+     "type": "vfx",
+     "name": "zoom punch",
+     "t": 262.38,
+     "auto": true,
+     "on_word": 262.38,
+     "word": "better,",
+     "why": "the emphasis on way better"
+    },
+    {
+     "type": "emoji",
+     "emoji": "🎯",
+     "name": "🎯",
+     "t": 285.42,
+     "seconds": 0.8,
+     "auto": true,
+     "on_word": 285.42,
+     "word": "taste.",
+     "why": "the payoff: it is about taste",
+     "len_why": "for the line it reacts to"
+    },
+    {
+     "type": "sfx",
+     "name": "bell hit",
+     "t": 285.42,
+     "volume": 0.9,
+     "auto": true,
+     "fit": "full",
+     "fit_why": "the payoff line lands, the short ends",
+     "on_word": 285.42,
+     "word": "taste.",
+     "why": "the payoff line lands, the short ends",
+     "seconds": 0.34,
+     "len_why": "Claude: plays out (the payoff line lands, the short ends)"
+    }
+   ],
+   "opening": null,
+   "layout": null,
+   "grade": null,
+   "grade_amount": null,
+   "adjust": null,
+   "flip": null,
+   "cutout": null,
+   "retouch": null,
+   "stabilize": null,
+   "template": null,
+   "caption_style": null,
+   "pacing": {
+    "mood": "calm",
+    "intensity": 0.5,
+    "max_pause_seconds": 0.3,
+    "zoom_scale": 1.12,
+    "reason": "an argument building to its point"
+   },
+   "pacing_auto": null,
+   "music": null,
+   "zoom": null,
+   "zoom_scale": null,
+   "reframe": null,
+   "captions": null,
+   "layers": null,
+   "edl": null,
+   "view_fix": null,
+   "pip": null,
+   "hud_pins": null,
+   "made": 1797289739
+  },
+  "quiet_beats_kept": 0,
+  "views": [],
+  "music_used": "Local Forecast",
+  "music_used_id": "km-local-forecast",
+  "speakers": {
+   "voices": 0,
+   "colored_words": 0
+  },
+  "hook_seconds": 3.0,
+  "segments": 15,
+  "jump_cuts": 0,
+  "punch_ins": 7,
+  "punch_ins_held": 7,
+  "seconds_of_dead_air_cut": 0.0,
+  "flash_softened": null,
+  "timeline": [
+   [
+    213.94,
+    222.84,
+    8.9,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    222.84,
+    226.22,
+    3.38,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    226.22,
+    229.7,
+    3.48,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    229.7,
+    232.6,
+    2.9,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    232.6,
+    235.38,
+    2.78,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    235.38,
+    241.12,
+    5.74,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    241.12,
+    244.0,
+    2.88,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    244.0,
+    249.6,
+    5.6,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    249.6,
+    251.02,
+    1.42,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    251.02,
+    261.6,
+    10.58,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    261.6,
+    264.98,
+    3.38,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    264.98,
+    269.2,
+    4.22,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    269.2,
+    278.0,
+    8.8,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    278.0,
+    280.62,
+    2.62,
+    false,
+    true,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ],
+   [
+    280.62,
+    285.76,
+    5.14,
+    false,
+    false,
+    false,
+    1.0,
+    false,
+    1.0,
+    1.0
+   ]
+  ],
+  "length": 71.82,
+  "music_extra_ids": [],
+  "exported": {
+   "aspect": "9:16",
+   "size": 1080,
+   "fps": 30,
+   "quality": "standard",
+   "width": 1080,
+   "height": 1920
+  },
+  "reframed": true,
+  "layout_used": {
+   "kind": "camera",
+   "cam": null,
+   "top": 0.0,
+   "pip": null,
+   "side": null,
+   "game_x": null,
+   "pins": []
+  },
+  "cutout_used": {
+   "bg": null,
+   "behind": 0,
+   "retouch": 0,
+   "masked": false
+  },
+  "steady_used": null,
+  "titles_left_out": [],
+  "tiles_used": [],
+  "voice_check": {
+   "checked": 15,
+   "missing": [],
+   "match": 0.922
+  },
+  "meme_places": [],
+  "memes_full": [],
+  "memes_split": [],
+  "sound_levels": {
+   "master": true,
+   "lufs": -14.1,
+   "peak": -1.5,
+   "lra": 3.3,
+   "gain": 0.5,
+   "punch_kept": false,
+   "hits_above_voice": [
+    5.8,
+    5.9
+   ],
+   "before": {
+    "lufs": -13.9,
+    "peak": -0.2,
+    "lra": 3.9
+   },
+   "seconds": 3.3
+  },
+  "brand_used": null
+ }
+]

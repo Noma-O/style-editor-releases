@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "credit": "Sample video: \"Make a lot of money without a hit song or product\" by No Labels Necessary (youtube.com/watch?v=6iJK5CudL0E), CC BY 3.0, cut 0:25-5:15",
+ "source": "https://www.youtube.com/watch?v=6iJK5CudL0E",
+ "recording": {
+  "name": "Sample video.mp4",
+  "file": "sample.mp4",
+  "sha256": "f3b9d60e40637ffa7733a0404e62026d1f65577bf700aa1fadcab12b0ba07286"
+ },
+ "words": {
+  "file": "words.json",
+  "sha256": "687381368de228128d362ff5448788ac61f9dfb7efd35838bac75dda6d041c9f"
+ },
+ "rows": {
+  "file": "rows.json",
+  "sha256": "a537674d74d5949b6d13a7b43612ef23699d805af85b0ef50c706f99cd4cac96"
+ },
+ "author": {
+  "name": "No Labels Necessary",
+  "channel": "https://www.youtube.com/channel/UC7RgQTe5CiHZiMfb5qk8YuA",
+  "title": "Make a lot of money without a hit song or product",
+  "published": "2019-10-23",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "exports": {
+  "01-the-flop-book-that-beat-the-bestseller.mp4": {
+   "file": "short-1.mp4",
+   "sha256": "368a1c347b6f661d6d2786c2d4b9e208c85bbfd382024038a7c97e704a44b13e"
+  },
+  "02-ask-whose-business-model-the-advice-is-f.mp4": {
+   "file": "short-2.mp4",
+   "sha256": "5e861dcf4608fa092e296be671f40a41f2d9d1108d1e245860598a67cf9ef044"
+  },
+  "03-the-masses-don-t-love-bad-content.mp4": {
+   "file": "short-3.mp4",
+   "sha256": "60bcdc36b23ba18fee8659d12c8e4dfb55475685e2074ff68c93f614327884b6"
+  }
+ }
+}
