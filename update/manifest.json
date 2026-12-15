@@ -1,7 +1,7 @@
 {
-  "build": 691,
-  "version": "1.0.691",
-  "package": "style-editor-691.tar.gz",
-  "sha256": "f6767743146e74a3e894a81434fa17ab3424ec0458a3790af71ac83d3bf7eaf4",
-  "notes": "Release D: endings keep the other person's reaction to the punchline, no silent gags, clearer messages on the website, storage limit per account for sites"
+  "build": 695,
+  "version": "1.0.695",
+  "package": "style-editor-695.tar.gz",
+  "sha256": "6dc0a7eb8b38f36098daff343ca0f770f598b1fbc9b1521a8753b38790f6582d",
+  "notes": "Websites: a plain message when Claude can't be reached, and the sample project no longer counts against your storage. Settings shows how much space your account uses."
 }
