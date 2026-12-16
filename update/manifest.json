@@ -1,7 +1,7 @@
 {
-  "build": 698,
-  "version": "1.0.698",
-  "package": "style-editor-698.tar.gz",
-  "sha256": "0677892973d1a99243e5435709787eb4f392f1671a9776c462dc49b11d57344c",
-  "notes": "Shorts keep the comeback line they end on: a punchline said mid-sentence was being cut off"
+  "build": 701,
+  "version": "1.0.701",
+  "package": "style-editor-701.tar.gz",
+  "sha256": "dfad832cb9d62daafe70907bb755768218959ebb7f242ea2a98591be25eebe54",
+  "notes": "Make shorts shows progress while listening again (no more stuck at 45%) and picks up where it stopped; stream speakers labelled as the real people (12 voices -> 4)"
 }
