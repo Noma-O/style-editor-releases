@@ -1,7 +1,7 @@
 {
-  "build": 701,
-  "version": "1.0.701",
-  "package": "style-editor-701.tar.gz",
-  "sha256": "dfad832cb9d62daafe70907bb755768218959ebb7f242ea2a98591be25eebe54",
-  "notes": "Make shorts shows progress while listening again (no more stuck at 45%) and picks up where it stopped; stream speakers labelled as the real people (12 voices -> 4)"
+  "build": 702,
+  "version": "1.0.702",
+  "package": "style-editor-702.tar.gz",
+  "sha256": "36f8b858b225562339e4cdc763bb0e3bc41fcc45dbfd7d16a2c413ea0208a8d7",
+  "notes": "Making shorts from long recordings is faster: the step that listens again for missed words takes about half the time."
 }
