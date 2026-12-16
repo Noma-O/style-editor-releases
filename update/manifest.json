@@ -1,7 +1,7 @@
 {
-  "build": 702,
-  "version": "1.0.702",
-  "package": "style-editor-702.tar.gz",
-  "sha256": "36f8b858b225562339e4cdc763bb0e3bc41fcc45dbfd7d16a2c413ea0208a8d7",
-  "notes": "Making shorts from long recordings is faster: the step that listens again for missed words takes about half the time."
+  "build": 704,
+  "version": "1.0.704",
+  "package": "style-editor-704.tar.gz",
+  "sha256": "4a47fd6fe7aceb330df9f9ffa2884c7314954a57c9eca2736548f818c0438f4b",
+  "notes": "Make shorts in Quality or Quick: Quick uses far less Claude, each mode shows its rough cost."
 }
