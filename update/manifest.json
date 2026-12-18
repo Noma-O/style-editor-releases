@@ -1,7 +1,7 @@
 {
-  "build": 704,
-  "version": "1.0.704",
-  "package": "style-editor-704.tar.gz",
-  "sha256": "4a47fd6fe7aceb330df9f9ffa2884c7314954a57c9eca2736548f818c0438f4b",
-  "notes": "Make shorts in Quality or Quick: Quick uses far less Claude, each mode shows its rough cost."
+  "build": 713,
+  "version": "1.0.713",
+  "package": "style-editor-713.tar.gz",
+  "sha256": "c6aecf57cb99df061a32ebd1633b40e0ec160d87acde1ca9c3bd25391697047f",
+  "notes": "Endings close where the point closes; hum taken out only when heard; music runs on when a short replays; face follow switches exactly on camera cuts; keyboard picking on the recording tab; edit pace in Match a video."
 }
